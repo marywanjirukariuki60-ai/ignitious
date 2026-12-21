@@ -1,0 +1,2529 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#fff1f5" name="theme-color"/>
+  <title>
+   Ignitious &mdash; Chapter 20 ♡
+  </title>
+  <!-- ========================================= -->
+    <!-- STYLES: all CSS is kept in this one file -->
+    <!-- ========================================= -->
+    <style>
+   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+:root{--bg:#fff7ef;--ink:#2d1b39;--muted:#735e79;--primary:#9c4d91;--secondary:#f4a7bd;--card:#fff;--line:#ead8e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;transition:.3s;position:relative}body:before{content:'✦　 ·　 ✧　　 ·　 ✦　　·　 ✧　　·　 ✦';position:fixed;inset:0;pointer-events:none;z-index:-1;color:#d98aa7;opacity:.10;font-size:22px;letter-spacing:24px;line-height:110px;overflow:hidden;transform:rotate(-12deg) scale(1.2)}nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:13px 6%;background:#fff9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.logo{font:20px Pacifico;color:var(--primary)}nav a{margin:0 8px;color:var(--ink);text-decoration:none;font-size:12px;font-weight:700}button,.upload{cursor:pointer;border:0;border-radius:30px;padding:13px 20px;font-weight:800;background:var(--primary);color:white}.theme{background:white;color:var(--ink);border:1px solid var(--line);padding:10px}.surprise-theme{width:42px;height:42px;padding:0;font-size:21px;display:inline-grid;place-items:center;box-shadow:0 5px 15px #44234a16;transition:transform .25s,background .25s}.surprise-theme:hover{transform:rotate(-12deg) scale(1.08)}.hero{min-height:90vh;display:grid;place-items:center;text-align:center;padding:90px 20px;background:var(--hero-bg,linear-gradient(135deg,#fce3eb,#fff4d9,#e9defb));position:relative;overflow:hidden}.hero:before,.hero:after{content:'✦';position:absolute;font-size:100px;color:#fff9;animation:float 4s infinite}.hero:before{left:8%;top:18%}.hero:after{right:9%;bottom:12%}@keyframes float{50%{transform:translateY(-20px) rotate(20deg)}}.tag,.eyebrow{color:var(--primary);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.tag{display:inline-block;background:#fff9;padding:12px 18px;border-radius:30px}h1{font:700 clamp(55px,11vw,115px)/.95 'Playfair Display';margin:25px 0}h1 em{color:var(--primary)}.hero p,.lead{max-width:700px;margin:0 auto;color:#705a79;line-height:1.9}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}.alt{background:white;color:var(--primary);border:1px solid var(--line)}section{max-width:1100px;margin:auto;padding:80px 7%}.center{text-align:center}h2{font:700 clamp(36px,6vw,60px)/1.1 'Playfair Display';margin:15px 0 22px}.paper,.tile,.letter,.countbox{background:var(--card);border:1px solid var(--line);border-radius:25px;padding:30px;box-shadow:0 16px 45px #44234a14}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.tile{transition:.25s}.tile:hover{transform:translateY(-7px) rotate(-1deg)}.emoji{font-size:35px}.tile h3{font:700 23px 'Playfair Display'}.tile p,.letter p,.event p{font-size:14px;color:var(--muted);line-height:1.9}.uploadarea{background:linear-gradient(135deg,#f7dce9,#eee3ff);border-radius:28px;padding:30px}.upload{display:inline-block;background:var(--ink);color:white}.upload input{display:none}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:25px}.polaroid{background:white;padding:10px 10px 17px;box-shadow:0 10px 28px #4b2d501c;transform:rotate(var(--tilt));position:relative}.polaroid img{width:100%;aspect-ratio:4/4.4;object-fit:cover;display:block}.polaroid input{width:100%;border:0;border-bottom:1px solid #ead8e8;padding:11px 3px 5px;font:italic 14px 'Playfair Display';outline:none;color:#513b55;background:white}.polaroid button{position:absolute;right:15px;top:15px;padding:5px 9px;background:#fff;color:#422b4b}.empty{min-height:180px;border:2px dashed #bd91c1;border-radius:18px;background:#fff9;display:grid;place-items:center;color:#765a7e;padding:20px;line-height:1.6}.lettergrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px}.art{border-radius:25px;background:linear-gradient(145deg,#9c4d91,#3e285f);color:white;display:grid;place-items:center;text-align:center;padding:30px;min-height:330px}.heart{font-size:100px;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.12)}}.art p{font:italic 25px 'Playfair Display'}.signature{font:24px Pacifico;color:var(--primary)}.timeline{max-width:650px;margin:35px auto;text-align:left}.event{padding:0 0 25px 25px;border-left:2px solid var(--secondary);position:relative}.event:before{content:'';position:absolute;left:-7px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--primary)}.event h3{font:700 22px 'Playfair Display';margin:0 0 7px}.countbox{max-width:760px;margin:28px auto 0;background:linear-gradient(130deg,#fff,#fff0f6)}.countgrid{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.countunit{min-width:90px;padding:17px 10px;background:#f7e7f0;border-radius:17px}.countunit strong{display:block;font:700 36px 'Playfair Display';color:var(--primary)}.countunit span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.musicbox{max-width:760px;margin:25px auto 0;background:#f7e8f0;border-radius:20px;padding:23px;text-align:left}.musicbox input{max-width:100%;margin-top:10px}.musicbox audio{width:100%;margin-top:12px}.question{max-width:700px;margin:28px auto 0;padding:28px;border-radius:24px;background:#f7e8f0;box-shadow:0 12px 35px #44234a12}.answers{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}.answers button:nth-child(2){background:#6b5976}.answerText{min-height:25px;margin-top:17px;color:var(--primary);font-weight:700}.final{text-align:center;background:linear-gradient(135deg,#3d2457,#8d4c88);color:white;padding:95px 20px}.final .eyebrow{color:#ffd9e8}.final p{max-width:650px;margin:auto;line-height:1.9;color:#f6e9f5}.final h2{font-size:clamp(44px,8vw,80px)}.gold{background:#ffd16f;color:#3d2457;margin-top:25px}#reveal{display:none;max-width:650px;margin:25px auto;padding:23px;border:1px solid #ffffff66;border-radius:20px;background:#ffffff18;line-height:1.9}.birthdaycard{display:none;max-width:650px;margin:30px auto 0;padding:35px;border-radius:25px;background:linear-gradient(145deg,#fff0f5,#ffe7b9);color:#48294c;box-shadow:0 15px 50px #170d2b55;animation:pop .6s ease}.birthdaycard h3{font:700 36px 'Playfair Display';margin:0 0 10px}.birthdaycard p{color:#674b68}.birthdaycard .big{font-size:50px}@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}footer{text-align:center;padding:25px;color:var(--muted);font-size:11px;letter-spacing:2px}.confetti{position:fixed;top:-15px;width:9px;height:14px;z-index:20;animation:fall 3s linear forwards;pointer-events:none}@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:.2}}@media(max-width:700px){nav a{display:none}.grid{grid-template-columns:1fr}.lettergrid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}section{padding:65px 6%}.countunit{min-width:70px}.countunit strong{font-size:29px}}
+
+.photo-wall .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;max-width:1100px;margin:42px auto 8px;align-items:start}
+.photo-wall .polaroid{background:#fff2e9;padding:12px 12px 17px;border-radius:4px;box-shadow:0 16px 32px #08030a70;transform:rotate(var(--tilt));}
+.photo-wall .photo-frame{height:clamp(340px,43vw,500px);position:relative;background:linear-gradient(145deg,#f4dce5,#e8dff3);display:grid;place-items:center;overflow:hidden;border-radius:3px}
+.photo-wall .photo-preview{width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;display:block;position:relative;z-index:0}
+.photo-wall .photo-placeholder{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:8px;color:#805766;font-size:11px;letter-spacing:2px;line-height:1.8;pointer-events:none}
+.photo-wall .photo-caption{width:100%;border:0;background:transparent;text-align:center;padding:12px 3px 0;color:#513b55;font:italic 600 17px 'Playfair Display';outline:none}
+.photo-wall .photo-caption:focus{border-bottom:1px solid #bd8299}
+.scratch-wrap{max-width:700px;margin:28px auto 0;position:relative;border-radius:8px;overflow:hidden;border:12px solid #fff0e8;box-shadow:0 18px 45px #08030a80}
+.scratch-message{padding:42px 30px;background:linear-gradient(135deg,#f8e4e7,#f1d8e5);min-height:245px;display:grid;place-items:center;color:#542b40}
+.scratch-message h3{font:700 29px 'Playfair Display';margin:10px 0}
+.scratch-message p{color:#704d60;line-height:1.9;margin:0}
+.scratch-wrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.scratch-reset{margin-top:15px;background:var(--ink);color:white}
+@media(max-width:650px){.photo-wall .gallery{grid-template-columns:1fr;max-width:460px;gap:24px}.photo-wall .photo-frame{height:clamp(320px,92vw,430px)}}
+
+.theme-surprise-note{position:fixed;top:86px;right:24px;z-index:30;width:min(270px,calc(100vw - 34px));padding:23px 19px 19px;background:linear-gradient(145deg,#fff8c9,#ffef9f);color:#59452d;border:1px solid #eadb8a;border-radius:4px 4px 13px 4px;box-shadow:0 14px 30px #3c263326;font-family:'Playfair Display',serif;text-align:center;opacity:0;transform:translateY(-14px) rotate(3deg) scale(.92);pointer-events:none;clip-path:polygon(0 0,100% 0,100% 94%,94% 100%,0 100%)}
+.theme-surprise-note:before{content:' ';position:absolute;top:-8px;left:calc(50% - 31px);width:62px;height:17px;background:#fff9dfb8;transform:rotate(-3deg);box-shadow:0 1px 3px #8b784522}
+.theme-surprise-note strong{display:block;font:800 9px 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;color:#987044}
+.theme-surprise-note span{display:block;font:italic 17px/1.45 'Playfair Display',serif}
+.theme-surprise-note.show{animation:stickyPop 3.8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes stickyPop{0%{opacity:0;transform:translateY(-14px) rotate(3deg) scale(.92)}12%,82%{opacity:1;transform:translateY(0) rotate(-2deg) scale(1)}100%{opacity:0;transform:translateY(-8px) rotate(1deg) scale(.98)}}
+@keyframes surpriseToast{0%{opacity:0;transform:translateY(-8px)}15%,75%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-8px)}}
+
+.photo-wall .photo-reveal{position:absolute;inset:0;z-index:1;border:0;border-radius:0;padding:20px;background:linear-gradient(145deg,rgba(248,223,229,.76),rgba(233,196,210,.76));backdrop-filter:blur(2px);color:#70475a;display:grid;place-content:center;gap:12px;text-align:center;transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .55s;transform-origin:left center}
+.photo-wall .photo-reveal .reveal-stamp{font-size:35px}
+.photo-wall .photo-reveal strong{font:italic 600 22px 'Playfair Display';letter-spacing:.4px}
+.photo-wall .photo-reveal small{font-size:10px;letter-spacing:3px;text-transform:uppercase}
+.photo-wall .photo-frame.is-revealed .photo-reveal{transform:perspective(900px) rotateY(-105deg);opacity:0;pointer-events:none}
+.photo-wall .photo-frame.is-revealed .photo-preview{animation:photoPop .75s cubic-bezier(.2,.8,.2,1) both}
+@keyframes photoPop{0%{transform:scale(1.08);filter:blur(5px);opacity:.55}100%{transform:scale(1);filter:blur(0);opacity:1}}
+.photo-wall .photo-frame:not(.has-photo) .photo-reveal{display:none}
+.photo-wall .photo-frame.is-revealed{box-shadow:inset 0 0 0 5px #fff8}
+
+.friendship-finale{max-width:none;margin:0;padding:95px 20px 110px;text-align:center;background:radial-gradient(circle at 50% 20%,#79508a,#342044 72%);color:#fff;overflow:hidden}
+.friendship-finale .eyebrow{color:#ffd9e8}.friendship-finale h2{font-size:clamp(42px,7vw,76px);color:#fff}.friendship-finale h2 em{color:#ffd0df}.friendship-finale .lead{color:#f2e5f3}.envelope-stage{min-height:270px;display:grid;place-items:center;margin:25px auto 5px;perspective:1000px}
+.envelope{width:min(430px,86vw);height:245px;position:relative;transition:transform .7s;filter:drop-shadow(0 20px 24px #160d2480)}.envelope-back{position:absolute;inset:0;background:#e9b9c9;border-radius:8px}.envelope-front{position:absolute;inset:0;background:linear-gradient(145deg,#f7dce5,#d99bb4);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:25px;color:#673b57;z-index:4}.envelope-front span{font-size:35px}.envelope-front small{font-size:9px;letter-spacing:3px;font-weight:800;margin-top:5px}.envelope-flap{position:absolute;inset:0;background:#f3cad7;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s;z-index:5;backface-visibility:hidden}.letter-paper{position:absolute;z-index:3;left:5%;width:90%;bottom:10px;height:215px;overflow:hidden;background:#fffaf5;color:#49334b;border-radius:5px;padding:22px 25px;text-align:left;box-shadow:0 5px 18px #2a173333;transition:transform 1s,bottom 1s,height 1s;line-height:1.8}.letter-paper h3{font:700 25px 'Playfair Display';margin:10px 0}.letter-paper p{font-size:13px;color:#66536a;line-height:1.85}.letter-top{font-size:9px;letter-spacing:2px;color:#a05b82;font-weight:800}.letter-ending{font-weight:800;color:#8c4779!important}.letter-paper .signature{font-size:21px;margin-top:15px}.envelope.open .envelope-flap{transform:rotateX(180deg);z-index:1}.envelope.open .letter-paper{height:min(650px,68vh);min-height:440px;bottom:35px;transform:translateY(-35px);overflow-y:auto;z-index:6}.envelope.open .envelope-front{opacity:.08;transition:opacity .4s .4s}.letter-hint{font-size:12px;color:#e9d8ed;margin-top:15px}.friendship-finale .gold{background:#ffd16f;color:#3d2457;margin-top:12px}.friendship-finale .gold:disabled{opacity:.7;cursor:default}
+@media(max-width:600px){.friendship-finale{padding:75px 16px}.envelope-stage{min-height:245px}.envelope{height:220px}.letter-paper{padding:17px 18px}.envelope.open .letter-paper{min-height:430px;height:68vh}}
+
+
+/* Playful opening gate */
+body.site-locked{overflow:hidden}
+.opening-gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 20% 15%,#fff5d9 0,transparent 32%),radial-gradient(circle at 85% 80%,#e5d9ff 0,transparent 35%),linear-gradient(135deg,#f9dfe9,#fff7ed 52%,#e7e1fb);transition:opacity .7s,visibility .7s}
+.opening-gate.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+.gate-card{width:min(560px,100%);padding:clamp(28px,6vw,52px);border:1px solid #ffffffd9;border-radius:32px;background:#ffffffd9;box-shadow:0 25px 80px #45294a25;text-align:center;position:relative;overflow:hidden}
+.gate-spark{font-size:46px;display:inline-block;animation:gateBob 1.8s ease-in-out infinite}
+@keyframes gateBob{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(12deg)}}
+.gate-kicker{font-size:10px;letter-spacing:3px;font-weight:800;color:#9c4d91;text-transform:uppercase;margin:12px 0}
+.gate-card h1{font-size:clamp(37px,8vw,65px);margin:12px 0 16px;color:#382344}
+.gate-card h1 em{color:#9c4d91}
+.gate-card p{color:#735e79;line-height:1.8;margin:0 auto;max-width:420px}
+.gate-buttons{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;min-height:75px;margin-top:25px;position:relative}
+.gate-yes{background:linear-gradient(135deg,#9c4d91,#684b9a);box-shadow:0 10px 24px #9c4d9145;min-width:150px}
+.gate-no{background:#f0e9f2;color:#58445f;border:1px solid #e1d5e5;min-width:120px;position:relative;transition:left .16s ease,top .16s ease,transform .2s}
+.gate-no .no-icon{display:inline-block;margin-left:5px;animation:noWiggle .55s ease-in-out infinite alternate}
+@keyframes noWiggle{from{transform:rotate(-18deg) translateY(-2px)}to{transform:rotate(18deg) translateY(2px)}}
+.gate-message{display:none;margin:23px auto 0;padding:20px;border-radius:20px;background:linear-gradient(135deg,#fff0f6,#f3edff);color:#593c61;line-height:1.85;animation:pop .5s ease}
+.gate-message.show{display:block}
+.gate-enter{display:none;margin-top:17px;background:#33213e}
+.gate-enter.show{display:inline-block}
+.gate-foot{font-size:11px!important;margin-top:17px!important;color:#9a829d!important}
+@media(prefers-reduced-motion:reduce){.gate-spark,.gate-no .no-icon{animation:none}.gate-no{transition:none}}
+
+
+/* Chapter 20 birthday experience */
+.birthday-focus{max-width:none;padding:92px 7%;background:radial-gradient(circle at 15% 15%,#fff0d6,transparent 32%),linear-gradient(135deg,#fff5f8,#f0e8ff 55%,#fff4df);}
+.birthday-focus .birthday-inner{max-width:980px;margin:auto;text-align:center}
+.birthday-focus .birthday-kicker{display:inline-block;padding:10px 16px;border-radius:30px;background:#fff;color:#925080;font-size:10px;font-weight:800;letter-spacing:3px;text-transform:uppercase;box-shadow:0 8px 25px #5a315014}
+.birthday-focus h2{font-size:clamp(42px,7vw,76px);margin:20px 0 14px}
+.birthday-focus .birthday-intro{max-width:690px;margin:0 auto;color:#705a79;line-height:1.9}
+.wish-reveal-card{max-width:760px;margin:32px auto 0;padding:30px;border-radius:28px;background:#ffffffd9;border:1px solid #ead8e8;box-shadow:0 20px 55px #44234a16}
+.wish-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:24px;text-align:left}
+.wish-line{padding:15px 17px;border-radius:16px;background:linear-gradient(120deg,#fff3f6,#f7f0ff);color:#654b69;font-size:13px;line-height:1.6;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .35s}
+.wish-line.visible{opacity:1;transform:translateY(0)}
+.wish-line b{color:#9c4d91;margin-right:7px}
+.cake-stage{max-width:720px;margin:30px auto 0;padding:30px 20px 25px;border-radius:28px;background:linear-gradient(145deg,#fff0f4,#f2eaff);box-shadow:0 18px 50px #44234a14}
+.candle-field{max-width:430px;margin:0 auto 8px;display:flex;justify-content:center;flex-wrap:wrap;gap:7px 8px;min-height:65px;align-content:end}
+.mini-candle{width:8px;height:32px;border-radius:5px 5px 2px 2px;background:repeating-linear-gradient(0deg,#fff 0 5px,#e8a6c4 5px 10px);position:relative;box-shadow:0 2px 4px #6b3b5818}
+.mini-candle:before{content:'';position:absolute;width:10px;height:15px;border-radius:70% 30% 60% 40%;background:radial-gradient(circle at 45% 65%,#fff8a6 0 18%,#ffb347 45%,#ff7d57 75%);left:-1px;top:-17px;filter:drop-shadow(0 0 5px #ffb347);animation:flicker .8s infinite alternate}
+.cake-stage.blown .mini-candle:before{opacity:0;transform:scale(.2);animation:none}
+@keyframes flicker{to{transform:rotate(8deg) scale(.88);filter:drop-shadow(0 0 2px #ffb347)}}
+.cake-emoji{font-size:105px;line-height:1.15;filter:drop-shadow(0 10px 8px #6e365522)}
+.birthday-reveal{display:none;max-width:650px;margin:24px auto 0;padding:23px;border-radius:20px;background:#fff;color:#67456b;line-height:1.85;animation:pop .5s ease}
+.birthday-reveal.show{display:block}
+.birthday-reveal h3{font:700 29px 'Playfair Display';color:#9c4d91;margin:0 0 8px}
+.birthday-finale{max-width:none;margin:0;padding:100px 20px;text-align:center;color:white;background:radial-gradient(circle at 50% 0%,#a15c9b,#3b2453 68%);overflow:hidden}
+.birthday-finale .eyebrow{color:#ffdfb0}
+.birthday-finale h2{font-size:clamp(45px,8vw,88px);color:white;margin:18px 0}
+.birthday-finale p{max-width:700px;margin:0 auto;color:#f4e8f4;line-height:1.95}
+.birthday-finale .gold{margin-top:28px}
+@media(max-width:650px){.wish-lines{grid-template-columns:1fr}.birthday-focus{padding:70px 6%}.wish-reveal-card{padding:22px 17px}.cake-stage{padding:24px 12px}}
+
+
+/* Heart-hold letter reveal inspired by Mary's reference */
+.heart-letter-section{background:#eff9f6;color:#173b3a;padding:95px 20px 100px;text-align:center;max-width:none;overflow:hidden}
+.heart-letter-section .eyebrow{color:#188b83}
+.heart-letter-section h2{color:#173b3a;font-size:clamp(42px,7vw,76px)}
+.heart-letter-section h2 em{color:#188b83}
+.heart-letter-section .lead{color:#657c7a;max-width:800px}
+.heart-hold-stage{display:grid;place-items:center;min-height:280px;margin:15px auto 0}
+.heart-hold{width:238px;height:238px;border-radius:50%;padding:28px 18px;background:radial-gradient(circle at 32% 25%,#e8b7a5,#c88f78 70%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;box-shadow:0 18px 45px #7a554b35,0 0 0 12px #ffffff80;position:relative;touch-action:none;user-select:none;transition:transform .2s,box-shadow .2s}
+.heart-hold:active,.heart-hold.holding{transform:scale(.96);box-shadow:0 12px 32px #7a554b45,0 0 0 15px #ffffff9c}
+.heart-hold-icon{font-size:56px;line-height:1;filter:drop-shadow(0 5px 5px #71413c35);animation:heartBeat 1.25s infinite}
+@keyframes heartBeat{50%{transform:scale(1.13)}}
+.heart-hold strong{font-size:16px;letter-spacing:.2px}
+.hold-progress{height:4px;width:100px;border-radius:10px;background:#ffffff55;overflow:hidden}
+.hold-progress i{display:block;width:0;height:100%;background:#fff;border-radius:10px}
+.heart-hold.holding .hold-progress i{width:100%;transition:width 1.8s linear}
+.heart-letter-section .letter-hint{color:#65817d;font-size:13px;margin-top:0}
+.revealed-letter{display:none;max-width:760px;margin:34px auto 0;background:#fffdf8;color:#49334b;text-align:left;border:1px solid #dcebe5;border-radius:22px;padding:clamp(24px,5vw,48px);box-shadow:0 20px 55px #173b3a18;line-height:1.85;animation:letterRise .8s ease both}
+.revealed-letter.show{display:block}
+.revealed-letter h3{font:700 30px 'Playfair Display';margin:12px 0}
+.revealed-letter p{font-size:14px;color:#66536a;line-height:1.9}
+.revealed-letter .letter-top{font-size:10px;letter-spacing:2px;color:#188b83;font-weight:800}
+.revealed-letter .letter-ending{font-weight:800;color:#188b83!important}
+.revealed-letter .signature{font-size:23px;margin-top:18px}
+@keyframes letterRise{from{opacity:0;transform:translateY(25px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:600px){.heart-letter-section{padding:72px 17px}.heart-hold{width:215px;height:215px}.heart-hold-stage{min-height:250px}.revealed-letter{padding:23px 20px}}
+/* Birthday newspaper and future-you message */
+.birthday-paper-section{padding-top:65px;padding-bottom:65px}
+.birthday-paper{max-width:820px;margin:28px auto 0;background:#fffdf6;border:1px solid #dfd5c5;padding:clamp(20px,4vw,42px);box-shadow:0 18px 45px #3d24571a;color:#292a29;transform:rotate(-.4deg)}
+.paper-masthead{font:700 clamp(27px,5vw,48px)/1 'Playfair Display';letter-spacing:1px;text-transform:uppercase;border-bottom:4px double #393632;padding-bottom:13px}
+.paper-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:10px 0;border-bottom:1px solid #aaa}
+.paper-kicker{font-size:11px;font-weight:800;letter-spacing:3px;margin-top:22px;color:#9a684a}
+.paper-headline{font:700 clamp(34px,6vw,60px)/1.02 'Playfair Display';margin:12px 0;color:#262321}
+.paper-subhead{font:italic 20px 'Playfair Display';color:#6b5a50}
+.paper-columns{display:grid;grid-template-columns:1.3fr .7fr;gap:24px;text-align:left;margin-top:22px}
+.paper-columns p{font:14px/1.85 Georgia,serif;color:#514a43}
+.paper-stamp{align-self:center;border:2px solid #b87962;color:#a45d4b;padding:14px 10px;text-align:center;font:800 13px/1.5 'DM Sans';letter-spacing:2px;transform:rotate(7deg)}
+.future-letter-card{max-width:760px;margin:28px auto 0;padding:30px;background:linear-gradient(135deg,#fff8e9,#f7e9f4);border:1px solid var(--line);border-radius:24px;box-shadow:0 15px 40px #44234a12}
+.future-letter-card p{line-height:1.9;color:var(--muted)}
+.future-letter-content{display:none;text-align:left;margin:20px auto 0;max-width:620px;padding-top:18px;border-top:1px solid #e6d7df}
+.future-letter-content.show{display:block;animation:letterRise .6s ease both}
+@media(max-width:650px){.paper-columns{grid-template-columns:1fr}.paper-stamp{justify-self:center}.birthday-paper{transform:none}}
+
+
+/* Balanced finishing touches: cinematic polish, playful moments and accessible motion. */
+#readingProgress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--primary),var(--secondary),#ffd16f);z-index:1000;box-shadow:0 1px 8px #9c4d9140;transition:width .08s linear}
+#backToTop{position:fixed;right:20px;bottom:20px;z-index:40;width:46px;height:46px;padding:0;border-radius:50%;background:var(--ink);color:#fff;box-shadow:0 8px 24px #24152c35;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}
+#backToTop.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.birthday-boost{max-width:760px;margin:28px auto 0;padding:24px 26px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,var(--card),color-mix(in srgb,var(--secondary) 18%,var(--card)));box-shadow:0 14px 36px #44234a12;text-align:center}
+.birthday-boost .boost-spark{font-size:28px;margin-bottom:5px}
+.birthday-boost p{min-height:54px;margin:8px auto 16px;max-width:600px;color:var(--muted);font:italic 21px/1.55 'Playfair Display',serif}
+.birthday-boost button{padding:11px 18px}
+.birthday-boost .boost-label{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--primary);font-weight:800}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* New friendship interactions */
+.interactive-section{max-width:1050px;margin:0 auto;padding:76px 7%}
+.note-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:32px auto 0;max-width:900px}
+.memory-note{min-height:180px;padding:25px 20px 20px;text-align:left;border-radius:5px 5px 16px 5px;background:linear-gradient(145deg,#fff5b9,#ffed9a);color:#59452d;box-shadow:0 12px 25px #3c26331b;transform:rotate(var(--tilt));border:1px solid #eadb8a;white-space:normal}
+.memory-note:nth-child(2){background:linear-gradient(145deg,#dff6ed,#c8eadf);color:#254a43}
+.memory-note:nth-child(3){background:linear-gradient(145deg,#f1e5ff,#e4d5fa);color:#45365d}
+.memory-note:nth-child(4){background:linear-gradient(145deg,#ffe5e7,#ffd5dc);color:#633b46}
+.memory-note:nth-child(5){background:linear-gradient(145deg,#e4f0ff,#d2e5fb);color:#304967}
+.memory-note:nth-child(6){background:linear-gradient(145deg,#fff0d9,#ffe1bd);color:#67452b}
+.memory-note strong{display:block;font:700 20px 'Playfair Display';margin:0 0 12px}
+.memory-note span{display:block;font:13px/1.7 'DM Sans',sans-serif}
+.memory-note small{display:block;margin-top:15px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;opacity:.7}
+.memory-note .note-hidden{display:none}
+.memory-note.open{transform:rotate(0) translateY(-5px) scale(1.02);box-shadow:0 18px 35px #3c26332a}
+.memory-note.open .note-hidden{display:block}
+.memory-note.open .note-tease{display:none}
+.open-when-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:850px;margin:30px auto 0;text-align:left}
+.when-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 10px 28px #44234a0d}
+.when-card button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;background:transparent;color:var(--ink);padding:0;border-radius:0}
+.when-card button strong{font:700 19px 'Playfair Display'}
+.when-card .when-message{display:none;color:var(--muted);font-size:13px;line-height:1.8;padding-top:15px}
+.when-card.open .when-message{display:block;animation:pop .35s ease}
+.quiz-card{max-width:760px;margin:28px auto 0;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 38px #44234a12;text-align:left}
+.quiz-progress{font-size:11px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase}
+.quiz-question{font:700 25px 'Playfair Display';margin:15px 0}
+.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quiz-options button{background:#f7e8f0;color:var(--ink);text-align:left;border:1px solid var(--line);border-radius:14px}
+.quiz-options button:hover{background:#f0d8e8}
+.quiz-feedback{min-height:48px;margin-top:16px;color:var(--primary);font-weight:700;line-height:1.6}
+.quiz-next{margin-top:10px}
+@media(max-width:700px){.note-board{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.memory-note{min-height:165px;padding:18px 14px}.open-when-grid{grid-template-columns:1fr}.quiz-options{grid-template-columns:1fr}.interactive-section{padding:60px 6%}}
+
+
+/* Chapter 20 finishing touches */
+.extra-panel{max-width:900px;margin:28px auto;padding:28px;border-radius:26px;background:var(--card);border:1px solid var(--line);box-shadow:0 15px 40px #44234a12}
+.secret-trigger{background:linear-gradient(120deg,var(--primary),#7655a5);margin-top:20px}.secret-message{display:none;margin:22px auto 0;max-width:620px;padding:24px;border-radius:18px;background:#fff4c9;color:#554329;line-height:1.9;transform:rotate(-1deg)}.secret-message.show{display:block;animation:pop .45s ease}
+.memory-day{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;text-align:left}.memory-day img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;background:#f5e7ef}.memory-day-copy p{color:var(--muted);line-height:1.9}
+.gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.gift-box{min-height:170px;background:linear-gradient(145deg,#fff0f5,#f0e6ff);color:#54345e;border:1px solid #ead8e8;border-radius:20px;font-size:42px;display:grid;place-items:center;gap:8px}.gift-box span{font:700 14px 'DM Sans'}.gift-box small{font:12px 'DM Sans';display:block}.gift-box.opened{background:linear-gradient(145deg,#fff5ce,#ffe4b5)}
+.bucket-list{max-width:700px;margin:25px auto;text-align:left;display:grid;gap:12px}.bucket-item{padding:15px 18px;border-radius:15px;background:var(--card);border:1px solid var(--line);display:flex;gap:12px;align-items:center;color:var(--ink)}.bucket-item input{width:18px;height:18px;accent-color:var(--primary)}.bucket-count{color:var(--primary);font-weight:800;margin-top:14px}
+.sound-bars{height:58px;display:flex;justify-content:center;align-items:center;gap:6px;margin:15px auto}.sound-bars i{display:block;width:7px;height:12px;border-radius:8px;background:var(--primary);opacity:.55}.sound-bars.playing i{animation:wave .7s ease-in-out infinite alternate}.sound-bars.playing i:nth-child(2n){animation-delay:.15s}.sound-bars.playing i:nth-child(3n){animation-delay:.3s}@keyframes wave{to{height:48px;opacity:1}}
+.cinematic-end{background:radial-gradient(circle at 50% 35%,#81518d,#302044 72%);color:#fff;border-radius:30px;padding:65px 25px;overflow:hidden;position:relative}.cinematic-end h2{font-size:clamp(38px,7vw,72px)}.cinematic-end p{max-width:620px;margin:0 auto;line-height:2;color:#f7eafa}.cinematic-end .end-credit{font:italic 22px 'Playfair Display';color:#ffd6e5;margin-top:25px}
+@media(max-width:700px){.memory-day{grid-template-columns:1fr}.gift-grid{grid-template-columns:1fr}.gift-box{min-height:130px}}
+
+
+/* A Little Reminder mini-game */
+.heart-game{max-width:820px;margin:28px auto;padding:28px;border-radius:26px;background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--secondary) 16%,var(--card)));border:1px solid var(--line);box-shadow:0 15px 40px #44234a12}
+.heart-game-intro{max-width:620px;margin:0 auto 22px;color:var(--muted);line-height:1.8}
+.heart-collection{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:620px;margin:24px auto}
+.heart-pick{min-height:118px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(145deg,#fff0f5,#f4eaff);color:#75466e;font-size:42px;box-shadow:0 8px 18px #44234a10;transition:transform .2s,background .2s}
+.heart-pick:hover{transform:translateY(-5px) rotate(-3deg)}
+.heart-pick:disabled{cursor:default;opacity:1;background:#fff4d8;color:#624b39}
+.heart-pick small{display:block;font-size:10px;letter-spacing:1px;margin-top:5px;font-weight:800}
+.heart-game-progress{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--primary);font-weight:800}
+.heart-game-message{min-height:58px;max-width:620px;margin:18px auto 0;color:var(--ink);line-height:1.8;font-weight:600}
+.heart-game-finale{display:none;max-width:650px;margin:22px auto 0;padding:26px;border-radius:20px;background:#fff4d8;color:#5b4438;line-height:1.95;box-shadow:0 12px 28px #44234a12}
+.heart-game-finale.show{display:block;animation:pop .5s ease}
+.heart-game-finale strong{display:block;font:700 25px 'Playfair Display';margin-bottom:10px;color:#80516e}
+@media(max-width:520px){.heart-collection{grid-template-columns:repeat(2,minmax(0,1fr))}.heart-pick{min-height:100px}}
+
+
+/* Mary's Corner + Ignitious slideshow */
+.personal-gallery{padding:78px 6%;max-width:1180px;margin:auto}
+.personal-gallery .section-head{text-align:center;margin:0 auto 28px;max-width:760px}
+.personal-gallery h2{font:700 clamp(30px,5vw,48px) 'Playfair Display';margin:12px 0;color:var(--ink)}
+.personal-gallery .subcopy{color:var(--muted);line-height:1.8}
+.mary-feature{display:grid;grid-template-columns:minmax(230px,390px) 1fr;gap:34px;align-items:center;max-width:920px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(16px,3vw,28px);box-shadow:0 18px 50px #44234a12}
+.mary-photo-wrap{background:linear-gradient(135deg,#f8dce8,#f7edda);padding:14px;border-radius:18px;transform:rotate(-1.2deg)}
+.mary-photo{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:10px;background:#f7e8ed}
+.mary-photo-note{font:italic 15px 'Playfair Display';text-align:center;padding:12px 4px 2px;color:var(--muted)}
+.mary-copy h3{font:700 clamp(25px,4vw,38px) 'Playfair Display';margin:8px 0 14px}
+.mary-copy p{color:var(--muted);line-height:1.9}
+.ign-slideshow{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(14px,3vw,24px);box-shadow:0 18px 50px #44234a12}
+.ign-slide-frame{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(135deg,#eadce9,#f9e8dc);min-height:280px;display:grid;place-items:center}
+.ign-slide-image{display:block;width:100%;height:min(62vw,560px);min-height:280px;object-fit:contain;background:#2d1b39}
+.ign-slide-placeholder{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;color:#604c65;line-height:1.8}
+.ign-slide-placeholder strong{font-size:18px}
+.ign-slide-caption{text-align:center;font:italic 19px 'Playfair Display';padding:17px 8px 8px;color:var(--ink);min-height:52px}
+.ign-slide-controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding-top:8px}
+.ign-slide-controls button{min-width:48px}
+.ign-slide-controls .alt{background:#fff;color:var(--primary);border:1px solid var(--line)}
+.ign-slide-count{font-size:12px;font-weight:800;color:var(--muted);min-width:55px;text-align:center}
+@media(max-width:700px){.mary-feature{grid-template-columns:1fr}.mary-photo-wrap{max-width:340px;margin:auto;width:100%}.ign-slide-image{height:70vw;min-height:240px}.personal-gallery{padding:55px 5%}}
+
+/* ===== CHAPTER 20 GAMES ===== */
+.games-section{padding:88px 6%;background:linear-gradient(135deg,#fff6f0,#f8eaf4 55%,#f2edff)}
+.games-inner{max-width:1120px;margin:auto}.games-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.game-card{background:#fff;border:1px solid #ead8e8;border-radius:22px;padding:clamp(18px,3vw,26px);box-shadow:0 14px 35px #44234a0d;min-width:0}
+.game-card h3{font:700 23px 'Playfair Display',serif;margin:0 0 8px;color:var(--ink)}.game-card p{color:var(--muted);line-height:1.65}
+.game-tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--primary);font-weight:800;margin-bottom:10px}
+.game-btn,.game-option{border:0;border-radius:999px;padding:11px 17px;background:var(--primary);color:#fff;font-weight:800;cursor:pointer;margin:5px 5px 5px 0;transition:transform .2s,filter .2s}
+.game-btn:hover,.game-option:hover{transform:translateY(-2px);filter:brightness(1.08)}.game-option{background:#f7eaf3;color:#55324f;border:1px solid #ead8e8}
+.game-result{min-height:28px;margin-top:12px;font-weight:700;color:var(--primary);line-height:1.5}.game-options{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.mystery-boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}.mystery-box{font-size:32px;background:#fff3f7;border:1px solid #f0d4e1;border-radius:16px;padding:20px 5px;cursor:pointer;min-height:88px}
+.star-field{min-height:145px;background:linear-gradient(135deg,#302044,#563b69);border-radius:16px;padding:12px;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:center;justify-items:center;margin-top:12px}
+.star-target{border:0;background:transparent;color:#ffe28a;font-size:27px;cursor:pointer;filter:drop-shadow(0 0 7px #ffe28a);padding:4px}.star-target:active{transform:scale(.7)}
+.wheel-wrap{display:grid;place-items:center;gap:12px}.wheel-disc{width:190px;height:190px;border-radius:50%;border:8px solid #fff;box-shadow:0 5px 20px #44234a22;background:conic-gradient(#f7c7d9 0 60deg,#fbe8a6 60deg 120deg,#c8e9dc 120deg 180deg,#d9c9f3 180deg 240deg,#f6d4b2 240deg 300deg,#c5e0f4 300deg);display:grid;place-items:center;font-size:42px;transition:transform 2.6s cubic-bezier(.12,.75,.15,1)}
+.match-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:15px}.match-card{min-height:66px;border:1px solid #ead8e8;border-radius:12px;background:#f8edf5;color:#55324f;font-size:25px;cursor:pointer}.match-card.flipped,.match-card.matched{background:#fff4dc}.match-card.matched{opacity:.55;cursor:default}
+.memory-question{font-weight:800;margin:15px 0 8px}.game-small{font-size:12px;color:var(--muted)}
+@media(max-width:720px){.games-grid{grid-template-columns:1fr}.games-section{padding:65px 5%}.wheel-disc{width:165px;height:165px}.match-card{min-height:58px}}
+
+
+/* Cinematic opening treatment — keeps the original YES / NO challenge */
+.opening-gate{
+  background:
+    radial-gradient(ellipse at 50% 45%,rgba(173,113,174,.25),transparent 42%),
+    radial-gradient(circle at 12% 18%,rgba(255,214,157,.13),transparent 28%),
+    radial-gradient(circle at 88% 82%,rgba(239,154,191,.16),transparent 30%),
+    linear-gradient(145deg,#160f25 0%,#30203f 48%,#171326 100%);
+  isolation:isolate;
+}
+.opening-gate:before{
+  content:"✦      ·       ✧        ·       ✦       ·       ✧";
+  position:absolute;inset:0;display:grid;place-items:center;
+  color:#ffe5b7;font-size:clamp(20px,4vw,42px);letter-spacing:clamp(10px,3vw,32px);
+  opacity:.22;pointer-events:none;animation:introDrift 18s linear infinite;
+}
+.opening-gate:after{
+  content:"CHAPTER TWENTY  ·  DECEMBER 25";
+  position:absolute;bottom:clamp(22px,5vh,48px);left:0;right:0;
+  text-align:center;color:#f6d9e7;font-size:9px;font-weight:800;
+  letter-spacing:4px;opacity:.72;pointer-events:none;
+}
+@keyframes introDrift{from{transform:rotate(0deg) scale(1.05)}to{transform:rotate(360deg) scale(1.05)}}
+.gate-card{
+  width:min(650px,100%);padding:clamp(32px,7vw,66px);
+  color:#fff;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.055));
+  border:1px solid rgba(255,255,255,.24);border-radius:34px;
+  box-shadow:0 30px 100px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.18);
+  backdrop-filter:blur(18px);animation:introCardIn 1s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes introCardIn{from{opacity:0;transform:translateY(24px) scale(.96);filter:blur(8px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+.gate-spark{font-size:clamp(48px,8vw,68px);filter:drop-shadow(0 0 22px rgba(255,211,145,.5))}
+.gate-kicker{color:#f4c5d9;letter-spacing:4px}
+.gate-card h1{color:#fff;font-size:clamp(48px,9vw,82px);line-height:1.02;text-shadow:0 8px 35px rgba(0,0,0,.22)}
+.gate-card h1 em{color:#ffd4a0}
+.gate-card p{color:#eee2f1}
+.gate-yes{background:linear-gradient(110deg,#e8a8c3,#f3c88e);color:#2b1b35;box-shadow:0 12px 34px rgba(232,168,195,.25)}
+.gate-no{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.gate-message{background:linear-gradient(135deg,rgba(255,240,246,.97),rgba(243,237,255,.97));color:#593c61}
+.gate-enter{background:#f6d39e;color:#2d1b39}
+.gate-foot{color:#e6d6e9!important}
+@media(prefers-reduced-motion:reduce){.opening-gate:before,.gate-card{animation:none}}
+
+
+/* Arrow-to-heart opening inspired by the user's reference */
+#arrowIntro{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;overflow:hidden;
+ background:radial-gradient(ellipse at 54% 42%,#fff9f0 0,#f9eee7 48%,#f4e8e5 100%);
+ transition:opacity .8s ease,visibility .8s ease}
+#arrowIntro.intro-gone{opacity:0;visibility:hidden;pointer-events:none}
+#arrowIntro .intro-inner{width:min(760px,94vw);min-height:min(650px,90vh);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 18px}
+#arrowIntro .intro-caption{font-family:Georgia,serif;font-size:clamp(18px,3vw,25px);color:#604c51;letter-spacing:.3px;margin:0 0 34px;text-align:center}
+#arrowIntro .heart-wrap{position:relative;width:150px;height:150px;display:grid;place-items:center;margin:0 auto}
+#arrowIntro .heart-glow{position:absolute;inset:-45px;border-radius:50%;background:radial-gradient(circle,rgba(238,67,126,.28),transparent 68%);filter:blur(9px);animation:heartGlow 2.2s ease-in-out infinite}
+#arrowIntro .heart-svg{width:132px;height:132px;overflow:visible;filter:drop-shadow(0 12px 20px rgba(183,35,87,.22));position:relative}
+#arrowIntro .heart-left,#arrowIntro .heart-right{transform-box:fill-box;transition:transform .95s cubic-bezier(.2,.8,.2,1)}
+#arrowIntro.opened .heart-left{transform:translateX(-43px) rotate(-18deg)}
+#arrowIntro.opened .heart-right{transform:translateX(43px) rotate(18deg)}
+#arrowIntro .bow-art{position:absolute;left:8%;bottom:16%;width:150px;height:160px;overflow:visible}
+#arrowIntro .arrow-art{position:absolute;left:calc(8% + 80px);bottom:calc(16% + 60px);width:185px;height:34px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;transform:translate(var(--drag-x,0px),var(--drag-y,0px)) rotate(-43deg);transform-origin:15px 50%;z-index:3;filter:drop-shadow(0 3px 3px #8a4b4b33)}
+#arrowIntro .arrow-art:active{cursor:grabbing} #arrowIntro .arrow-art *{pointer-events:none}
+#arrowIntro .pull-hint{position:absolute;right:8%;bottom:15%;font-size:10px;letter-spacing:3px;color:#987d82;font-weight:700}
+#arrowIntro .intro-small{font-size:12px;color:#9a8587;margin-top:34px;text-align:center}
+#arrowIntro .intro-continue{display:none;margin-top:22px;border:0;border-radius:30px;padding:13px 25px;background:#d94b7d;color:white;font-weight:800;letter-spacing:.4px;box-shadow:0 9px 24px #d94b7d44;cursor:pointer}
+#arrowIntro.opened .intro-continue{display:inline-block;animation:introPop .5s ease both}
+#arrowIntro .intro-inner.launched .arrow-art{transition:transform .62s cubic-bezier(.2,.8,.2,1),opacity .4s .25s;transform:translate(280px,-270px) rotate(-43deg) scale(.72);opacity:0}
+@keyframes heartGlow{0%,100%{transform:scale(.94);opacity:.7}50%{transform:scale(1.12);opacity:1}}
+@keyframes introPop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){#arrowIntro .bow-art{left:2%;bottom:19%;transform:scale(.78);transform-origin:bottom left}#arrowIntro .arrow-art{left:calc(2% + 62px);bottom:calc(19% + 47px);width:155px}#arrowIntro .pull-hint{right:4%;bottom:13%;font-size:9px}#arrowIntro .heart-wrap{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){#arrowIntro *{animation:none!important;transition:none!important}}
+
+
+
+/* ===== FULL-SCREEN CHAPTER 20 SLIDE REVEAL ===== */
+#arrowIntro{background:radial-gradient(circle at 50% 44%,#fff9f1 0,#f7e9e8 55%,#eee2e9 100%)}
+#arrowIntro .intro-inner{z-index:5}
+#arrowIntro .heart-wrap{width:clamp(160px,22vw,220px);height:clamp(160px,22vw,220px)}
+#arrowIntro .heart-svg{width:100%;height:100%}
+#arrowIntro.opened .heart-left{transform:translateX(-65px) rotate(-28deg) scale(1.12)}
+#arrowIntro.opened .heart-right{transform:translateX(65px) rotate(28deg) scale(1.12)}
+#arrowIntro .intro-reveal{position:absolute;inset:0;z-index:4;display:grid;place-items:center;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,#fff7ed 0,#f7e6ed 55%,#e8dff2 100%);transition:opacity .25s ease,visibility .25s ease}
+#arrowIntro.slide-open .intro-reveal{opacity:1;visibility:visible}
+#arrowIntro .intro-curtain{position:absolute;top:0;bottom:0;width:51%;z-index:2;background:linear-gradient(145deg,#2b1b39,#684267 52%,#9c4d91);box-shadow:0 0 55px #2d173744;transition:transform 1.45s cubic-bezier(.16,.78,.18,1)}
+#arrowIntro .intro-curtain-left{left:0;transform-origin:left center;border-right:2px solid #f4c9d7}
+#arrowIntro .intro-curtain-right{right:0;transform-origin:right center;border-left:2px solid #f4c9d7}
+#arrowIntro.slide-open .intro-curtain-left{transform:perspective(1200px) rotateY(-105deg) translateX(-105%)}
+#arrowIntro.slide-open .intro-curtain-right{transform:perspective(1200px) rotateY(105deg) translateX(105%)}
+#arrowIntro .intro-slide-copy{position:relative;z-index:1;width:min(1050px,90vw);padding:clamp(25px,6vw,70px);text-align:center;color:#382344;opacity:0;transform:scale(.82) translateY(25px);filter:blur(8px);transition:opacity .9s ease 1s,transform 1.1s cubic-bezier(.2,.8,.2,1) 1s,filter .9s ease 1s}
+#arrowIntro.slide-open .intro-slide-copy{opacity:1;transform:scale(1) translateY(0);filter:blur(0)}
+#arrowIntro .slide-sparkles{font-size:clamp(22px,4vw,38px);color:#b47a8d;letter-spacing:10px;margin-bottom:18px}
+#arrowIntro .slide-kicker{font-size:clamp(9px,1.5vw,12px);letter-spacing:clamp(3px,.8vw,7px);font-weight:800;color:#98617d;margin:0 0 22px}
+#arrowIntro .intro-slide-copy h2{font:700 clamp(48px,11vw,130px)/.88 'Playfair Display',serif;letter-spacing:-2px;margin:0;color:#382344}
+#arrowIntro .intro-slide-copy h2 em{font-style:normal;color:#a54e83;text-shadow:0 8px 28px #a54e8322}
+#arrowIntro .slide-name{font:clamp(16px,2.5vw,25px) 'DM Sans',sans-serif;font-weight:800;letter-spacing:clamp(8px,2vw,17px);margin:26px 0 17px;color:#6e4b70}
+#arrowIntro .slide-message{font:italic clamp(15px,2.2vw,22px)/1.7 'Playfair Display',serif;color:#755d77;margin:0 auto}
+#arrowIntro .slide-date{display:inline-block;margin-top:34px;padding:12px 20px;border-top:1px solid #c9a7b9;border-bottom:1px solid #c9a7b9;font-size:9px;letter-spacing:4px;font-weight:800;color:#98617d}
+#arrowIntro.slide-open .intro-inner>:not(#introContinue){opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+#arrowIntro .intro-continue{position:fixed;z-index:8;left:50%;bottom:clamp(24px,6vh,55px);transform:translateX(-50%);margin:0;white-space:nowrap;background:linear-gradient(110deg,#9c4d91,#d85f91);box-shadow:0 12px 35px #6a315b44}
+#arrowIntro.slide-open .intro-continue{display:inline-block;animation:introPop .5s ease 1.65s both}
+@media(max-width:520px){
+ #arrowIntro .intro-slide-copy{width:94vw;padding:22px 12px}
+ #arrowIntro .intro-slide-copy h2{font-size:clamp(48px,14vw,78px)}
+ #arrowIntro .slide-name{letter-spacing:7px}
+ #arrowIntro .slide-date{letter-spacing:2px}
+ #arrowIntro .intro-continue{bottom:25px;font-size:12px;padding:12px 18px}
+}
+@media(prefers-reduced-motion:reduce){#arrowIntro .intro-curtain,#arrowIntro .intro-slide-copy{transition:none!important}}
+
+  </style>
+ </head>
+ <body class="site-locked">
+
+  <section id="arrowIntro" aria-label="Pull the arrow to open the birthday surprise">
+   <div class="intro-inner" id="introInner">
+    <p class="intro-caption">a little something, for you</p>
+    <div class="heart-wrap" id="introHeart">
+     <span class="heart-glow"></span>
+     <svg class="heart-svg" viewBox="0 0 140 140" aria-hidden="true">
+      <defs><linearGradient id="heartPink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8bb0"/><stop offset=".55" stop-color="#ed477d"/><stop offset="1" stop-color="#c91f62"/></linearGradient></defs>
+      <path class="heart-left" d="M70 119 C54 105 15 77 15 43 C15 17 47 6 70 34 Z" fill="url(#heartPink)"/>
+      <path class="heart-right" d="M70 119 C86 105 125 77 125 43 C125 17 93 6 70 34 Z" fill="url(#heartPink)"/>
+      <path d="M39 35 Q47 24 57 34" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+     </svg>
+    </div>
+    <svg class="bow-art" viewBox="0 0 160 170" aria-hidden="true">
+     <path d="M44 10 C14 36 18 128 44 155" fill="none" stroke="#674a3e" stroke-width="5" stroke-linecap="round"/>
+     <path d="M44 10 L44 155" fill="none" stroke="#b28b69" stroke-width="1.6"/>
+     <path d="M44 10 L53 4 M44 155 L53 161" stroke="#674a3e" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <svg class="arrow-art" id="introArrow" viewBox="0 0 190 34" role="button" tabindex="0" aria-label="Pull and release the arrow">
+     <path d="M7 17 L171 17" stroke="#6b4b3e" stroke-width="3" stroke-linecap="round"/>
+     <path d="M171 17 L153 5 L158 17 L153 29 Z" fill="#d7b66c" stroke="#8c6b45" stroke-width="1"/>
+     <path d="M7 17 L21 8 L17 17 L21 26 Z" fill="#d94b7d"/>
+     <path d="M10 17 L0 5 L5 17 L0 29 Z" fill="#a83a67"/>
+     <path d="M29 11 L39 17 L29 23" fill="none" stroke="#d7b66c" stroke-width="2"/>
+    </svg>
+    <div class="pull-hint">PULL &amp; RELEASE</div>
+    <p class="intro-small" id="introSmall">Drag the arrow toward the heart, then let go ✦</p>
+    <button class="intro-continue" id="introContinue" type="button">Open your birthday surprise →</button>
+   </div>
+   <div class="intro-reveal" id="introReveal" aria-hidden="true">
+    <div class="intro-curtain intro-curtain-left"></div>
+    <div class="intro-curtain intro-curtain-right"></div>
+    <div class="intro-slide-copy">
+     <div class="slide-sparkles">✦　✧　✦</div>
+     <p class="slide-kicker">A LITTLE SOMETHING, FOR YOU</p>
+     <h2>HAPPY<br><em>CHAPTER 20</em></h2>
+     <div class="slide-name">IGNITIOUS</div>
+     <p class="slide-message">A whole new chapter. A thousand new memories.<br>And so much good waiting ahead.</p>
+     <div class="slide-date">DECEMBER 25 · YOUR DAY</div>
+    </div>
+   </div>
+  </section>
+
+  <div aria-hidden="true" id="readingProgress">
+  </div>
+  <div aria-labelledby="gateTitle" aria-modal="true" class="opening-gate" id="openingGate" role="dialog">
+   <div class="gate-card">
+    <div aria-hidden="true" class="gate-spark">
+     🎁
+    </div>
+    <div class="gate-kicker">
+     A birthday story · made just for you
+    </div>
+    <h1 id="gateTitle">
+     Hey,
+     <em>
+      Ignitious!
+     </em>
+    </h1>
+    <p>
+     Mary has prepared something special for you. But first&hellip; are you ready to open your birthday surprise?
+    </p>
+    <div class="gate-buttons" id="gateButtons">
+     <button class="gate-yes" id="gateYes" type="button">
+      YES, LET'S GO ✨
+     </button>
+     <button class="gate-no" id="gateNo" type="button">
+      No
+      <span aria-hidden="true" class="no-icon">
+       🙈
+      </span>
+     </button>
+    </div>
+    <div class="gate-message" id="gateMessage">
+     <strong>
+      Something special, just for you. 💛
+     </strong>
+     <br/>
+     Before anything else, remember this: you are genuinely appreciated. Thank you for being such a wonderful friend, for the laughs, the memories, and for showing up through thick and thin. This little corner of the internet was made just for you &mdash; from Mary, with friendship.
+    </div>
+    <button class="gate-enter" id="gateEnter" type="button">
+     Okay, show me my birthday website &rarr;
+    </button>
+    <p class="gate-foot" id="gateFoot">
+     P.S. That &ldquo;No&rdquo; button looks a little suspicious&hellip;
+    </p>
+   </div>
+  </div>
+  <nav>
+   <div class="logo">
+    for Ignitious ♡
+   </div>
+   <div>
+    <a href="#birthday-wishes">
+     Birthday wishes
+    </a>
+    <a href="#birthday-cake">
+     Make a wish
+    </a>
+    <a href="#photos">
+     Photos
+    </a>
+    <a href="#mary-corner">
+     Mary
+    </a>
+    <a href="#ign-gallery">
+     Ignitious
+    </a>
+    <a href="#friendship-quiz">
+     Quiz
+    </a>
+    <a href="#open-when">
+     Open when&hellip;
+    </a>
+    <a href="#letter">
+     Letter
+    </a>
+    <button aria-label="Reveal a surprise colour theme" class="theme surprise-theme" onclick="changeTheme()" title="A little colour surprise">
+     🎁
+    </button>
+   </div>
+  </nav>
+  <section class="center" id="birthdaySoundtrack" style="padding-top:28px;padding-bottom:24px">
+   <div class="eyebrow">
+    A little soundtrack 🎶
+   </div>
+   <h2 style="font-size:clamp(28px,4vw,42px)">
+    Let the birthday surprise sing
+   </h2>
+   <p class="lead">
+    Mary picked the song for this chapter. It starts when you open the surprise &mdash; if your browser pauses it, just press play.
+   </p>
+   <div class="musicbox">
+    <strong>
+     🎧 Ignitious&rsquo; Chapter 20 soundtrack
+    </strong>
+    <br/>
+    <audio controls="" id="player" preload="metadata" src="birthday.mp3" style="width:min(100%,520px);margin-top:14px">
+    </audio>
+    <p id="musicNote" style="font-size:12px;color:var(--muted)">
+     Your song file: birthday.mp3 (change the audio src filename if your song has a different name).
+    </p>
+   </div>
+  </section>
+  <header class="hero">
+   <div>
+    <div class="tag">
+     25 December 2026 &middot; Birthday boy alert
+    </div>
+    <h1>
+     It's your
+     <br/>
+     <em>
+      Chapter 20,
+     </em>
+     <br/>
+     Ignitious!
+    </h1>
+    <p>
+     Today is all about you &mdash; your journey, your dreams, your laughter and the amazing person you're becoming. Here's to twenty years of you and a brand-new chapter full of possibility.
+    </p>
+    <div class="actions">
+     <button onclick="document.querySelector('#birthday-wishes').scrollIntoView({behavior:'smooth'})">
+      Open your birthday wishes &darr;
+     </button>
+     <button class="alt" onclick="party()">
+      🎉 Start the celebration
+     </button>
+    </div>
+   </div>
+  </header>
+  <section class="birthday-focus" id="birthday-wishes">
+   <div class="birthday-inner">
+    <div class="birthday-kicker">
+     A birthday wish from Mary &middot; 25.12.2026
+    </div>
+    <h2>
+     Twenty looks like a
+     <em style="color:var(--primary)">
+      beautiful beginning.
+     </em>
+    </h2>
+    <p class="birthday-intro">
+     Ignitious, may this new chapter bring you courage for the big dreams, patience for the journey, people who genuinely support you, and countless reasons to be proud of how far you've come. You deserve a year that feels as special as today.
+    </p>
+    <div class="wish-reveal-card">
+     <div class="eyebrow">
+      20 wishes for your 20th birthday
+     </div>
+     <h3 style="font:700 30px 'Playfair Display';margin:10px 0;color:var(--ink)">
+      A little wish for every year ✨
+     </h3>
+     <p style="color:var(--muted);font-size:13px;line-height:1.8">
+      Open them one by one. Each one is a reminder of the good things I hope find you.
+     </p>
+     <div class="wish-lines" id="wishLines">
+      <div class="wish-line">
+       <b>
+        01
+       </b>
+       May you always find reasons to smile.
+      </div>
+      <div class="wish-line">
+       <b>
+        02
+       </b>
+       May your hard work open beautiful doors.
+      </div>
+      <div class="wish-line">
+       <b>
+        03
+       </b>
+       May you be brave enough to chase big dreams.
+      </div>
+      <div class="wish-line">
+       <b>
+        04
+       </b>
+       May peace find you on the busy days.
+      </div>
+      <div class="wish-line">
+       <b>
+        05
+       </b>
+       May laughter never be far away.
+      </div>
+      <div class="wish-line">
+       <b>
+        06
+       </b>
+       May you keep learning and discovering.
+      </div>
+      <div class="wish-line">
+       <b>
+        07
+       </b>
+       May good opportunities meet your effort.
+      </div>
+      <div class="wish-line">
+       <b>
+        08
+       </b>
+       May you always believe in your abilities.
+      </div>
+      <div class="wish-line">
+       <b>
+        09
+       </b>
+       May you find joy in the little things.
+      </div>
+      <div class="wish-line">
+       <b>
+        10
+       </b>
+       May your kindness come back to you.
+      </div>
+      <div class="wish-line">
+       <b>
+        11
+       </b>
+       May every setback teach you something valuable.
+      </div>
+      <div class="wish-line">
+       <b>
+        12
+       </b>
+       May you make memories worth keeping.
+      </div>
+      <div class="wish-line">
+       <b>
+        13
+       </b>
+       May you meet people who bring out your best.
+      </div>
+      <div class="wish-line">
+       <b>
+        14
+       </b>
+       May your ideas grow into something amazing.
+      </div>
+      <div class="wish-line">
+       <b>
+        15
+       </b>
+       May you celebrate every little win.
+      </div>
+      <div class="wish-line">
+       <b>
+        16
+       </b>
+       May your future be full of possibility.
+      </div>
+      <div class="wish-line">
+       <b>
+        17
+       </b>
+       May you never run out of hope.
+      </div>
+      <div class="wish-line">
+       <b>
+        18
+       </b>
+       May you have strength for every new challenge.
+      </div>
+      <div class="wish-line">
+       <b>
+        19
+       </b>
+       May you always know how appreciated you are.
+      </div>
+      <div class="wish-line">
+       <b>
+        20
+       </b>
+       May Chapter 20 be one of your best chapters yet. ♡
+      </div>
+     </div>
+     <button id="revealWishes" onclick="revealBirthdayWishes()" style="margin-top:24px" type="button">
+      Unwrap your 20 wishes 🎁
+     </button>
+    </div>
+   </div>
+   <div aria-live="polite" class="birthday-boost">
+    <div class="boost-spark">
+     ✨ 🎈 ✨
+    </div>
+    <div class="boost-label">
+     A little birthday boost
+    </div>
+    <p id="birthdayBoostText">
+     Chapter 20 looks good on you, Ignitious. Keep being curious, kind and unapologetically yourself. ♡
+    </p>
+    <button class="alt" id="birthdayBoostButton" type="button">
+     Give me another one ✨
+    </button>
+   </div>
+  </section>
+  <section class="center birthday-paper-section">
+   <div class="eyebrow">
+    The birthday edition &middot; 25 December 2026
+   </div>
+   <h2>
+    Breaking news:
+    <em style="color:var(--primary)">
+     Ignitious turns 20!
+    </em>
+   </h2>
+   <p class="lead">
+    Today's headline is all about one person worth celebrating.
+   </p>
+   <article class="birthday-paper">
+    <div class="paper-masthead">
+     The Chapter Times
+    </div>
+    <div class="paper-meta">
+     <span>
+      Special birthday edition
+     </span>
+     <span>
+      25 December 2026 &middot; No. 020
+     </span>
+    </div>
+    <div class="paper-kicker">
+     EXTRA! EXTRA! A NEW DECADE BEGINS
+    </div>
+    <h3 class="paper-headline">
+     LOCAL LEGEND ENTERS HIS TWENTIES
+    </h3>
+    <div class="paper-subhead">
+     Ignitious celebrates 20 years of becoming, growing and making his mark.
+    </div>
+    <div class="paper-columns">
+     <div>
+      <p>
+       In today's biggest story, Ignitious officially steps into Chapter 20. Friends describe him as someone whose presence, laughter and friendship have made ordinary days a little more memorable.
+      </p>
+      <p>
+       As this new chapter begins, the forecast is bright: bigger dreams, meaningful opportunities, good people, new adventures and plenty of reasons to celebrate. Sources close to the birthday boy (Mary, obviously) recommend that he enjoys every moment of his special day.
+      </p>
+     </div>
+     <div class="paper-stamp">
+      THE WORLD
+      <br/>
+      IS YOURS
+      <br/>
+      CHAPTER 20
+     </div>
+    </div>
+   </article>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    A friendship worth counting
+   </div>
+   <h2>
+    <span id="friendshipDaysHeading">
+     212
+    </span>
+    days. Countless little moments.
+   </h2>
+   <p class="lead">
+    From the day we met this year to today, every day has added another page to our story. And honestly? I'm grateful for every single one.
+   </p>
+   <div class="countbox">
+    <div class="eyebrow">
+     Our friendship timer &middot; since May 2026
+    </div>
+    <div class="countgrid">
+     <div class="countunit">
+      <strong id="friendshipDaysStrong">
+       212
+      </strong>
+      <span>
+       Days
+      </span>
+     </div>
+     <div class="countunit">
+      <strong id="friendshipHours">
+       00
+      </strong>
+      <span>
+       Hours
+      </span>
+     </div>
+     <div class="countunit">
+      <strong id="friendshipMinutes">
+       00
+      </strong>
+      <span>
+       Minutes
+      </span>
+     </div>
+     <div class="countunit">
+      <strong id="friendshipSeconds">
+       00
+      </strong>
+      <span>
+       Seconds
+      </span>
+     </div>
+    </div>
+    <p class="lead" style="margin-top:20px">
+     <strong>
+      <span id="friendshipDaysCopy">
+       212
+      </span>
+      days
+     </strong>
+     of laughter, learning, showing up, sharing ideas and making memories. And the count keeps going. ♡
+    </p>
+   </div>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    A plot twist called friendship
+   </div>
+   <h2>
+    Who knew school would give me you?
+   </h2>
+   <div class="paper">
+    <p class="lead">
+     We met this year, and I honestly didn't know one person could make school feel this special. Somewhere between classes, random conversations, hangouts and late nights, you became my favourite person and my best friend. You have been so good to me, through thick and thin, and I hope you know how much that means. Some people make life brighter just by being in it. You're one of those people, Ignitious. ♡
+    </p>
+   </div>
+  </section>
+  <section class="center" id="memories">
+   <div class="eyebrow">
+    Little things, big memories
+   </div>
+   <h2>
+    Our kind of memories 💗
+   </h2>
+   <p class="lead">
+    Not every memory needs a camera. Some live rent-free in the heart &mdash; but these deserve a spotlight.
+   </p>
+   <div class="grid">
+    <div class="tile">
+     <div class="emoji">
+      🎒
+     </div>
+     <h3>
+      School days &amp; silly things
+     </h3>
+     <p>
+      Meeting you at school was the plot twist I never saw coming. The laughs, little jokes and everyday moments became special because you were there.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      🌙
+     </div>
+     <h3>
+      Our late-night world
+     </h3>
+     <p>
+      Those nights spent together, talking about everything and nothing, laughing and forgetting what time it was. My favourite kind of time.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      🍟
+     </div>
+     <h3>
+      Hangout diaries
+     </h3>
+     <p>
+      Going out, making random plans and turning simple days into stories. Here's to many more spontaneous adventures together.
+     </p>
+    </div>
+   </div>
+  </section>
+  <section id="photos">
+   <div class="uploadarea photo-wall">
+    <div class="eyebrow">
+     Frozen little moments
+    </div>
+    <h2>
+     Our memories, in pictures 📸
+    </h2>
+    <p class="lead">
+     Add your photos in assets/images. They stay large and visible beneath the soft reveal cover &mdash; tap a photo to open the memory.
+    </p>
+    <div class="gallery" id="gallery">
+     <div class="polaroid photo-card" style="--tilt:-2deg">
+      <div class="photo-frame">
+       <img src="friends/schoolday.jpeg" alt="School days photo" class="photo-preview"/>
+       <div class="photo-placeholder">
+        Add your chosen photo
+        <strong>
+         here
+        </strong>
+        <br/>
+        in the friends/ folder
+       </div>
+      </div>
+      <input aria-label="Caption" class="photo-caption" value="School days"/>
+     </div>
+     <div class="polaroid photo-card" style="--tilt:1.5deg">
+      <div class="photo-frame">
+       <img src="friends/through.jpeg" alt="Late nights photo" class="photo-preview"/>
+       <div class="photo-placeholder">
+        Add your chosen photo
+        <strong>
+         here
+        </strong>
+        <br/>
+        in the friends/ folder
+       </div>
+      </div>
+      <input aria-label="Caption" class="photo-caption" value="Late nights"/>
+     </div>
+     <div class="polaroid photo-card" style="--tilt:1.8deg">
+      <div class="photo-frame">
+       <img src="friends/study.jpeg" alt="Study session photo" class="photo-preview"/>
+       <div class="photo-placeholder">
+        Add your chosen photo
+        <strong>
+         here
+        </strong>
+        <br/>
+        in the friends/ folder
+       </div>
+      </div>
+      <input aria-label="Caption" class="photo-caption" value="Study sessions"/>
+     </div>
+     <div class="polaroid photo-card" style="--tilt:-1.5deg">
+      <div class="photo-frame">
+       <img src="friends/crazymoment.jpeg" alt="Good vibes photo" class="photo-preview"/>
+       <div class="photo-placeholder">
+        Add your chosen photo
+        <strong>
+         here
+        </strong>
+        <br/>
+        in the friends/ folder
+       </div>
+      </div>
+      <input aria-label="Caption" class="photo-caption" value="Good vibes"/>
+     </div>
+     <div class="polaroid photo-card" style="--tilt:-1deg">
+      <div class="photo-frame">
+       <img src="friends/chapter.jpeg" alt="Random adventures photo" class="photo-preview"/>
+       <div class="photo-placeholder">
+        Add your chosen photo
+        <strong>
+         here
+        </strong>
+        <br/>
+        in the friends/ folder
+       </div>
+      </div>
+      <input aria-label="Caption" class="photo-caption" value="Random adventures"/>
+     </div>
+     <div class="polaroid photo-card" style="--tilt:2deg">
+      <div class="photo-frame">
+       <img src="friends/favourite.jpeg" alt="Favourite memories photo" class="photo-preview"/>
+       <div class="photo-placeholder">
+        Add your chosen photo
+        <strong>
+         here
+        </strong>
+        <br/>
+        in the friends/ folder
+       </div>
+      </div>
+      <input aria-label="Caption" class="photo-caption" value="Our favourite memories"/>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="personal-gallery" id="mary-corner">
+   <div class="section-head">
+    <div class="eyebrow">
+     A little corner from Mary ♡
+    </div>
+    <h2>
+     Just me, saying thank you.
+    </h2>
+    <p class="subcopy">
+     A small space for the person behind this surprise. Add one favourite photo of yourself and let this be your little hello to him.
+    </p>
+   </div>
+   <div class="mary-feature">
+    <div class="mary-photo-wrap">
+     <img src="mary/maryportrait.jpeg" alt="Mary's portrait" class="mary-photo"/>
+     <div class="ign-slide-placeholder" style="display:grid;position:static;aspect-ratio:4/5">
+      <strong>
+       Add Mary's photo
+      </strong>
+      <span>
+       Add your own Mary photo path here
+      </span>
+     </div>
+     <div class="mary-photo-note">
+      A little piece of this story is me, too. ♡
+     </div>
+    </div>
+    <div class="mary-copy">
+     <div class="eyebrow">
+      From your friend, Mary
+     </div>
+     <h3>
+      The one who made you this surprise ✨
+     </h3>
+     <p>
+      Some memories deserve their own little space. So here's mine &mdash; one photo, one smile, and a reminder that I'm grateful our paths crossed.
+     </p>
+     <p>
+      <em>
+       &ldquo;Here's to the laughs, the lessons, the random adventures and all the memories still waiting for us.&rdquo;
+      </em>
+     </p>
+    </div>
+   </div>
+  </section>
+  <section class="personal-gallery" id="ign-gallery">
+   <div class="section-head">
+    <div class="eyebrow">
+     The birthday boy, in frames 📸
+    </div>
+    <h2>
+     The Ignitious Gallery
+    </h2>
+    <p class="subcopy">
+     A slideshow dedicated to you. Add your favourite pictures of Ignitious and let each one have its moment.
+    </p>
+   </div>
+   <div class="ign-slideshow">
+    <div class="ign-slide-frame">
+     <img alt="Ignitious photo" class="ign-slide-image" id="ignSlideImage"/>
+     <div class="ign-slide-placeholder" id="ignSlidePlaceholder" style="display:none">
+      <strong>
+       Add your photo paths in the slideshow code
+      </strong>
+      <span>
+       Add your own image paths in the slideshow code
+      </span>
+     </div>
+    </div>
+    <div class="ign-slide-caption" id="ignSlideCaption">
+     Chapter 20 looks good on you. ♡
+    </div>
+    <div class="ign-slide-controls">
+     <button aria-label="Previous photo" class="alt" id="ignPrev" type="button">
+      &larr;
+     </button>
+     <span class="ign-slide-count" id="ignSlideCount">
+      1 / 5
+     </span>
+     <button aria-label="Pause slideshow" id="ignPlayPause" type="button">
+      Ⅱ Pause
+     </button>
+     <button aria-label="Next photo" class="alt" id="ignNext" type="button">
+      &rarr;
+     </button>
+    </div>
+   </div>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    The things that make us, us
+   </div>
+   <h2>
+    Our friendship in little chapters ✨
+   </h2>
+   <p class="lead">
+    Not just photos &mdash; the everyday things that became our favourite story.
+   </p>
+   <div class="grid">
+    <div class="tile">
+     <div class="emoji">
+      💻
+     </div>
+     <h3>
+      Coding together
+     </h3>
+     <p>
+      Debugging, figuring things out, helping each other and celebrating the tiny wins. Even the errors became part of the story.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      📚
+     </div>
+     <h3>
+      Reading together
+     </h3>
+     <p>
+      Sharing pages, studying side by side and making the long school days feel lighter. The best study partner energy.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      💡
+     </div>
+     <h3>
+      Sharing ideas
+     </h3>
+     <p>
+      Those conversations where one thought becomes ten more. I love how we can dream, plan and imagine things together.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      🗺️
+     </div>
+     <h3>
+      Little adventures
+     </h3>
+     <p>
+      Going places, trying things and collecting stories. Here's to more spontaneous plans and memories outside the classroom.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      🎧
+     </div>
+     <h3>
+      Vibes, vibes, vibes
+     </h3>
+     <p>
+      The jokes, the music, the random moments and the energy. Sometimes we don't even need a plan &mdash; just good vibes.
+     </p>
+    </div>
+    <div class="tile">
+     <div class="emoji">
+      🤍
+     </div>
+     <h3>
+      Showing up
+     </h3>
+     <p>
+      You showed up when it felt like no one else did. I will never take that kindness for granted. That means more than I can explain.
+     </p>
+    </div>
+   </div>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    Quick question for the birthday boy
+   </div>
+   <h2>
+    Do you know how special you are? 👀
+   </h2>
+   <div class="question">
+    <p class="lead">
+     Be honest, Ignitious&hellip; how lucky are you to have a best friend like me? 😂
+    </p>
+    <div class="answers">
+     <button onclick="answer(1)">
+      Extremely lucky 😌
+     </button>
+     <button onclick="answer(2)">
+      The luckiest, obviously 😂
+     </button>
+    </div>
+    <div class="answerText" id="answerText">
+    </div>
+   </div>
+  </section>
+  <section id="letter">
+   <div class="lettergrid">
+    <div class="art">
+     <div>
+      <div class="heart">
+       ♡
+      </div>
+      <p>
+       To my friend, Ignitious
+      </p>
+      <small>
+       with friendship
+      </small>
+     </div>
+    </div>
+    <div class="letter">
+     <div class="eyebrow">
+      A note from me to you
+     </div>
+     <h2>
+      Dear Ignitious,
+     </h2>
+     <p>
+      Happy birthday to someone who became so important to me in such a short time. I am genuinely grateful that we met this year. You have been a good friend, a genuinely good friend and one of the brightest parts of my school year.
+     </p>
+     <p>
+      Thank you for every hangout, every laugh, every late night and every moment you've been there through thick and thin. I hope life gives you the same kindness and happiness you bring to the people around you.
+     </p>
+     <p>
+      May your twentieth year be full of beautiful surprises, big wins, answered prayers and unforgettable adventures. And may we make even more memories worth looking back on.
+     </p>
+     <div class="signature">
+      Your friend, Mary ♡
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    A little secret between us
+   </div>
+   <h2>
+    There's something I want you to know 💌
+   </h2>
+   <p class="lead">
+    Scratch the soft pink cover to uncover a message from my heart.
+   </p>
+   <div class="scratch-wrap">
+    <div class="scratch-message">
+     <div>
+      <div style="font-size:38px">
+       🤍
+      </div>
+      <h3>
+       You showed up.
+      </h3>
+      <p>
+       When it felt like no one else did, you were there. I won't forget that. No number of words can fully explain what your friendship means to me. Thank you for choosing to show up, for being kind, and for making this year feel brighter.
+      </p>
+     </div>
+    </div>
+    <canvas aria-label="Scratch this surface to reveal a friendship message" id="scratch">
+    </canvas>
+   </div>
+   <button class="scratch-reset" onclick="resetScratch()" type="button">
+    &orarr; Reset scratch card
+   </button>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    No reasons. Just you.
+   </div>
+   <h2>
+    No list of reasons could explain how much you mean to me.
+   </h2>
+   <div class="paper">
+    <p class="lead">
+     I could try to explain it with a hundred paragraphs, but they would still fall short. It's in the way you show up, the way we laugh, the way we can share ideas, spend time together and turn ordinary days into memories. I don't need a perfect reason to value you this much. I'm simply grateful that you're you, and that this year brought you into my life. You are deeply appreciated, Ignitious. Always.
+    </p>
+   </div>
+  </section>
+  <section class="center future-section">
+   <style>
+    .future-section .future-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:850px;margin:32px auto 0;text-align:left}
+.future-section .future-card{display:flex;gap:16px;align-items:flex-start;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 30px #44234a0d;transition:transform .2s,box-shadow .2s}
+.future-section .future-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #44234a18}
+.future-section .future-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,#f9dce9,#eee3ff);font-size:24px}
+.future-section .future-card h3{font:700 20px 'Playfair Display';margin:2px 0 7px}
+.future-section .future-card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
+.future-section .future-note{max-width:650px;margin:28px auto 0;padding:20px 24px;border-radius:20px;background:linear-gradient(120deg,#fff0f5,#fff8e9);color:var(--primary);font:italic 19px 'Playfair Display'}
+@media(max-width:650px){.future-section .future-grid{grid-template-columns:1fr}.future-section .future-card{padding:18px}}
+   </style>
+   <div class="eyebrow">
+    A little wishlist for us
+   </div>
+   <h2>
+    More memories still to make ✨
+   </h2>
+   <p class="lead">
+    Every day of this friendship has given us a beautiful beginning. Here's to everything we still get to do, learn, build and celebrate together.
+   </p>
+   <div class="future-grid">
+    <article class="future-card">
+     <div class="future-icon">
+      💻
+     </div>
+     <div>
+      <h3>
+       Build cool things
+      </h3>
+      <p>
+       More coding sessions and building cool things.
+      </p>
+     </div>
+    </article>
+    <article class="future-card">
+     <div class="future-icon">
+      📚
+     </div>
+     <div>
+      <h3>
+       Study-date moments
+      </h3>
+      <p>
+       More reading and study dates.
+      </p>
+     </div>
+    </article>
+    <article class="future-card">
+     <div class="future-icon">
+      🗺️
+     </div>
+     <div>
+      <h3>
+       Random adventures
+      </h3>
+      <p>
+       Explore new places and go on random adventures.
+      </p>
+     </div>
+    </article>
+    <article class="future-card">
+     <div class="future-icon">
+      💡
+     </div>
+     <div>
+      <h3>
+       Big dreams, shared
+      </h3>
+      <p>
+       Keep sharing ideas, plans and big dreams.
+      </p>
+     </div>
+    </article>
+    <article class="future-card">
+     <div class="future-icon">
+      📸
+     </div>
+     <div>
+      <h3>
+       A thousand memories
+      </h3>
+      <p>
+       Take more pictures and make a thousand memories.
+      </p>
+     </div>
+    </article>
+    <article class="future-card">
+     <div class="future-icon">
+      🤍
+     </div>
+     <div>
+      <h3>
+       Always showing up
+      </h3>
+      <p>
+       Keep showing up for each other, through thick and thin.
+      </p>
+     </div>
+    </article>
+    <article class="future-card">
+     <div class="future-icon">
+      🏆
+     </div>
+     <div>
+      <h3>
+       Celebrate every win
+      </h3>
+      <p>
+       Celebrate each other's wins &mdash; big and small.
+      </p>
+     </div>
+    </article>
+   </div>
+   <div class="future-note">
+    &ldquo;The best part isn't just what we've already shared &mdash; it's everything still waiting for us.&rdquo; ♡
+   </div>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    The story so far
+   </div>
+   <h2>
+    From &ldquo;we just met&rdquo; to &ldquo;my person&rdquo;.
+   </h2>
+   <div class="timeline">
+    <div class="event">
+     <h3>
+      ✨ The unexpected meeting
+     </h3>
+     <p>
+      We met at school this year, not knowing we'd become such a big part of each other's days.
+     </p>
+    </div>
+    <div class="event">
+     <h3>
+      😂 The inside jokes
+     </h3>
+     <p>
+      Little moments turned into laughs and stories only we fully understand.
+     </p>
+    </div>
+    <div class="event">
+     <h3>
+      🌙 The nights &amp; adventures
+     </h3>
+     <p>
+      Time together, late-night talks and hangouts that made the year feel extra special.
+     </p>
+    </div>
+    <div class="event">
+     <h3>
+      🎂 Chapter 20 begins
+     </h3>
+     <p>
+      Now it's your turn to be celebrated. You deserve every bit of it.
+     </p>
+    </div>
+   </div>
+  </section>
+  <section class="interactive-section center" id="friendship-quiz">
+   <div class="eyebrow">
+    A tiny friendship challenge
+   </div>
+   <h2>
+    How well do you remember
+    <em style="color:var(--primary)">
+     our story?
+    </em>
+    👀
+   </h2>
+   <p class="lead">
+    Three quick questions for the birthday boy. No pressure&hellip; but Mary will be judging the answers 😂
+   </p>
+   <div class="quiz-card">
+    <div class="quiz-progress" id="quizProgress">
+     Question 1 of 3
+    </div>
+    <div class="quiz-question" id="quizQuestion">
+     What brought us together in the first place?
+    </div>
+    <div class="quiz-options" id="quizOptions">
+     <button data-answer="1" type="button">
+      A school moment
+     </button>
+     <button data-answer="0" type="button">
+      A random online game
+     </button>
+     <button data-answer="0" type="button">
+      A music concert
+     </button>
+     <button data-answer="0" type="button">
+      A shopping trip
+     </button>
+    </div>
+    <div aria-live="polite" class="quiz-feedback" id="quizFeedback">
+     Choose your answer, birthday boy.
+    </div>
+    <button class="quiz-next" hidden="" id="quizNext" type="button">
+     Next question &rarr;
+    </button>
+   </div>
+  </section>
+  <section class="interactive-section center" id="open-when">
+   <div class="eyebrow">
+    Little notes for different days
+   </div>
+   <h2>
+    Open when&hellip; 💌
+   </h2>
+   <p class="lead">
+    Not every day feels the same. Here are a few reminders from your friend, whenever you need one.
+   </p>
+   <div class="open-when-grid">
+    <article class="when-card">
+     <button aria-expanded="false" type="button">
+      <strong>
+       ☀️ Open when you need a smile
+      </strong>
+      <span>
+       ＋
+      </span>
+     </button>
+     <div class="when-message">
+      Remember our random jokes and the moments when we couldn't take anything seriously. I hope something makes you laugh today. You deserve plenty of good days, Ignitious. ♡
+     </div>
+    </article>
+    <article class="when-card">
+     <button aria-expanded="false" type="button">
+      <strong>
+       📚 Open when school feels a lot
+      </strong>
+      <span>
+       ＋
+      </span>
+     </button>
+     <div class="when-message">
+      Take things one step at a time. You have made it through challenging days before, and you can keep learning at your own pace. I'm cheering you on &mdash; one assignment and one win at a time.
+     </div>
+    </article>
+    <article class="when-card">
+     <button aria-expanded="false" type="button">
+      <strong>
+       🏆 Open when you achieve something
+      </strong>
+      <span>
+       ＋
+      </span>
+     </button>
+     <div class="when-message">
+      PAUSE AND CELEBRATE! Your effort deserves to be recognised. I hope you give yourself credit for how far you've come. May this be one of many wins worth remembering. 🎉
+     </div>
+    </article>
+    <article class="when-card">
+     <button aria-expanded="false" type="button">
+      <strong>
+       🌧️ Open when you need encouragement
+      </strong>
+      <span>
+       ＋
+      </span>
+     </button>
+     <div class="when-message">
+      A difficult day does not define your whole story. Be patient with yourself, remember what matters to you, and keep going in small steps. You are appreciated more than you know.
+     </div>
+    </article>
+   </div>
+  </section>
+  <section class="interactive-section center" id="hidden-notes">
+   <div class="eyebrow">
+    A little something hidden in plain sight
+   </div>
+   <h2>
+    Mary's sticky-note wall 📝
+   </h2>
+   <p class="lead">
+    Tap each note to turn it over. Six tiny reminders, just for you.
+   </p>
+   <div class="note-board">
+    <button class="memory-note" style="--tilt:-2deg" type="button">
+     <strong>
+      Remember this?
+     </strong>
+     <span class="note-tease">
+      There's a little reminder inside&hellip;
+     </span>
+     <span class="note-hidden">
+      Some of our best memories came from the simplest moments. Never underestimate an ordinary day with good company. ♡
+     </span>
+     <small>
+      Tap to reveal ✦
+     </small>
+    </button>
+    <button class="memory-note" style="--tilt:1.5deg" type="button">
+     <strong>
+      Official reminder
+     </strong>
+     <span class="note-tease">
+      A message from Mary&hellip;
+     </span>
+     <span class="note-hidden">
+      You are a genuinely good friend, and I'm grateful for the way you've shown up through thick and thin.
+     </span>
+     <small>
+      Tap to reveal ✦
+     </small>
+    </button>
+    <button class="memory-note" style="--tilt:-1deg" type="button">
+     <strong>
+      Breaking news!
+     </strong>
+     <span class="note-tease">
+      Today's headline is&hellip;
+     </span>
+     <span class="note-hidden">
+      Ignitious is officially 20 and still collecting reasons to make the world proud. Keep going, legend! 👑
+     </span>
+     <small>
+      Tap to reveal ✦
+     </small>
+    </button>
+    <button class="memory-note" style="--tilt:2deg" type="button">
+     <strong>
+      Study buddy files
+     </strong>
+     <span class="note-tease">
+      Classified memory&hellip;
+     </span>
+     <span class="note-hidden">
+      From reading together to sharing ideas, I'm glad some school days turned into a friendship I value.
+     </span>
+     <small>
+      Tap to reveal ✦
+     </small>
+    </button>
+    <button class="memory-note" style="--tilt:-1.5deg" type="button">
+     <strong>
+      Future plans
+     </strong>
+     <span class="note-tease">
+      A tiny prediction&hellip;
+     </span>
+     <span class="note-hidden">
+      More adventures, more laughter, more projects, more photos and plenty of new stories still waiting for us.
+     </span>
+     <small>
+      Tap to reveal ✦
+     </small>
+    </button>
+    <button class="memory-note" style="--tilt:1deg" type="button">
+     <strong>
+      One last thing
+     </strong>
+     <span class="note-tease">
+      Don't skip this one&hellip;
+     </span>
+     <span class="note-hidden">
+      Thank you for being you, Ignitious. Your friendship has made this year brighter. Happy Chapter 20! 🤝
+     </span>
+     <small>
+      Tap to reveal ✦
+     </small>
+    </button>
+   </div>
+  </section>
+  <section class="center" id="birthday-cake">
+   <div class="eyebrow">
+    Your birthday moment
+   </div>
+   <h2>
+    Twenty candles. One big wish. 🎂
+   </h2>
+   <p class="lead">
+    Take a moment, make a wish for your new chapter, then blow out all twenty candles.
+   </p>
+   <div class="cake-stage" id="cakeStage">
+    <div aria-label="Twenty birthday candles" class="candle-field">
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+     <span aria-hidden="true" class="mini-candle">
+     </span>
+    </div>
+    <div aria-hidden="true" class="cake-emoji">
+     🎂
+    </div>
+    <p style="font:italic 21px 'Playfair Display';color:#8a477f;margin:5px 0 18px">
+     Make a wish, birthday boy!
+    </p>
+    <button id="blowCandles" onclick="blowCandlesOut()" type="button">
+     I've made my wish &mdash; blow! ✨
+    </button>
+    <div class="birthday-reveal" id="candleMessage">
+     <h3>
+      Happy 20th Birthday, Ignitious! 🥳
+     </h3>
+     <p>
+      May this next chapter surprise you in the best ways. Keep growing, keep dreaming, keep being yourself. The world has so much waiting for you &mdash; go make it yours. From Mary, with friendship. ♡
+     </p>
+    </div>
+   </div>
+  </section>
+  <section class="birthday-finale" id="birthday-finale">
+   <div class="eyebrow">
+    This is your moment
+   </div>
+   <h2>
+    Here's to
+    <em>
+     20!
+    </em>
+   </h2>
+   <p>
+    Twenty years of becoming, learning, growing and collecting stories. May the years ahead bring you meaningful wins, unforgettable adventures, genuine happiness and the confidence to become everything you dream of being. Happy birthday, Ignitious!
+   </p>
+   <button class="gold" onclick="birthdayFinale()" type="button">
+    LET'S CELEBRATE YOU 🎉
+   </button>
+   <div class="birthdaycard" id="finalBirthdayCard">
+    <div class="big">
+     🎊🎂✨
+    </div>
+    <h3>
+     Chapter 20 is officially yours!
+    </h3>
+    <p>
+     Make it count. Make it joyful. Make it yours. With lots of appreciation, Mary ♡
+    </p>
+   </div>
+  </section>
+  <section class="center">
+   <div class="eyebrow">
+    A note to the future
+   </div>
+   <h2>
+    Dear Ignitious at
+    <em style="color:var(--primary)">
+     30&hellip;
+    </em>
+   </h2>
+   <p class="lead">
+    A little message from the beginning of your twenties, for the person you'll become.
+   </p>
+   <div class="future-letter-card">
+    <div style="font-size:42px">
+     ✉️
+    </div>
+    <h3 style="font:700 27px 'Playfair Display';margin:10px 0">
+     Open this ten years from now
+    </h3>
+    <p>
+     Before you open this, I hope life has been kind to you &mdash; and that even when it hasn't, you've found the strength to keep going.
+    </p>
+    <button id="futureLetterButton" onclick="revealFutureLetter()" type="button">
+     Open your message from 2026 ✨
+    </button>
+    <div class="future-letter-content" id="futureLetterContent">
+     <p>
+      <strong>
+       Dear Ignitious at 30,
+      </strong>
+     </p>
+     <p>
+      It's Mary, writing to you from the year you turned 20. I hope you still make room for laughter, curiosity and the little things that make life meaningful. I hope some of the dreams you carry today have found their way into your reality, and that the ones still waiting haven't lost their spark.
+     </p>
+     <p>
+      I hope you're proud of how far you've come, gentle with yourself about the things that took time, and surrounded by people who celebrate you sincerely. Never forget the younger version of you who had so much ahead of him. Keep learning, keep exploring, and keep being someone your younger self would be happy to meet.
+     </p>
+     <p>
+      And if life has changed a lot, that's okay too. I hope you have beautiful stories to tell. Happy birthday, from 20-year-old you's friend, Mary. ♡
+     </p>
+    </div>
+   </div>
+  </section>
+  <section class="friendship-finale heart-letter-section" id="last-surprise">
+   <div class="eyebrow">
+    Something from Mary's heart
+   </div>
+   <h2>
+    Hold the heart to reveal a
+    <br/>
+    <em>
+     letter 💌
+    </em>
+   </h2>
+   <p class="lead">
+    Press and hold the heart below. Don't let go until the letter appears &mdash; some things are worth the wait. 💕
+   </p>
+   <div class="heart-hold-stage">
+    <button aria-label="Press and hold to reveal Mary's letter" class="heart-hold" id="heartHold" type="button">
+     <span class="heart-hold-icon">
+      💝
+     </span>
+     <strong id="heartHoldLabel">
+      Press &amp; hold
+     </strong>
+     <span class="hold-progress">
+      <i id="holdProgress">
+      </i>
+     </span>
+    </button>
+   </div>
+   <p class="letter-hint" id="letterHint">
+    Keep holding for a little surprise. ♡
+   </p>
+   <article aria-hidden="true" class="revealed-letter" id="friendLetter">
+    <div class="letter-top">
+     A LITTLE SOMETHING FROM MARY ♡
+    </div>
+    <h3>
+     To my friend, Ignitious
+    </h3>
+    <p>
+     Happy 20th birthday! I wanted to make this final surprise something more meaningful than just another birthday message.
+    </p>
+    <p>
+     When we met at school, I didn't know that the simple moments &mdash; reading together, studying, hanging out, sharing ideas and laughing about the little things &mdash; would become memories I'd be so grateful to have.
+    </p>
+    <p>
+     Thank you for being a friend through thick and thin. Thank you for the good conversations, the encouragement, the laughter and for being part of my story. Not every day has to be perfect for a friendship to matter. What matters is having someone you can share the ordinary days with and still turn them into something worth remembering.
+    </p>
+    <p>
+     As you step into Chapter 20, I hope you keep believing in yourself and going after the things you dream about. I hope life gives you new places to explore, reasons to laugh, opportunities to grow and people who appreciate the person you are. And I hope we get to make many more memories &mdash; more reading and study sessions, more random hangouts, more ideas, more adventures and more moments we'll look back on and laugh about.
+    </p>
+    <p>
+     Whatever changes as life moves forward, I'll always be thankful that our paths crossed. You are appreciated, your friendship means a lot to me, and I&rsquo;m genuinely cheering you on in everything ahead.
+    </p>
+    <p class="letter-ending">
+     Happy 20th Birthday, Ignitious. Here's to Chapter Twenty and all the amazing chapters still ahead. ♡
+    </p>
+    <div class="signature">
+     Your friend,
+     <br/>
+     Mary
+    </div>
+   </article>
+  </section>
+  <section class="center" id="memory-of-day">
+   <div class="eyebrow">
+    One memory deserves the spotlight
+   </div>
+   <h2>
+    Memory of the day 📷
+   </h2>
+   <div class="extra-panel memory-day">
+    
+    <div class="memory-day-copy">
+     <div class="eyebrow">
+      From our school-day archives
+     </div>
+     <h3 style="font:700 27px 'Playfair Display'">
+      The little moments that became big memories
+     </h3>
+     <p>
+      Some days didn't look extraordinary when they happened. But looking back, the reading, the conversations, the laughter and simply spending time together are exactly what made this friendship special.
+     </p>
+     <p>
+      <strong>
+       Today's reminder:
+      </strong>
+      the best memories are often made in ordinary moments. ♡
+     </p>
+    </div>
+   </div>
+  </section>
+  <section class="center" id="mystery-gifts">
+   <div class="eyebrow">
+    Choose your birthday surprise
+   </div>
+   <h2>
+    Three mystery gifts 🎁
+   </h2>
+   <p class="lead">
+    Pick each box to reveal a little something from Mary. No peeking before you choose!
+   </p>
+   <div class="gift-grid">
+    <button class="gift-box" data-gift="0" type="button">
+     🎁
+     <span>
+      Gift number one
+     </span>
+     <small>
+      Tap to open
+     </small>
+    </button>
+    <button class="gift-box" data-gift="1" type="button">
+     🎁
+     <span>
+      Gift number two
+     </span>
+     <small>
+      Tap to open
+     </small>
+    </button>
+    <button class="gift-box" data-gift="2" type="button">
+     🎁
+     <span>
+      Gift number three
+     </span>
+     <small>
+      Tap to open
+     </small>
+    </button>
+   </div>
+   <p aria-live="polite" class="answerText" id="giftMessage">
+    Your surprises are waiting&hellip;
+   </p>
+  </section>
+  <section class="center" id="friendship-bucket">
+   <div class="eyebrow">
+    The next chapters
+   </div>
+   <h2>
+    Things we still have to do together 📝
+   </h2>
+   <p class="lead">
+    A tiny friendship bucket list. Tick them off as we make more memories.
+   </p>
+   <div class="bucket-list">
+    <label class="bucket-item">
+     <input type="checkbox"/>
+     Have another proper hangout and take plenty of pictures
+    </label>
+    <label class="bucket-item">
+     <input type="checkbox"/>
+     Plan a spontaneous day out
+    </label>
+    <label class="bucket-item">
+     <input type="checkbox"/>
+     Have a study session that actually stays focused 😂
+    </label>
+    <label class="bucket-item">
+     <input type="checkbox"/>
+     Discover a new favourite food spot
+    </label>
+    <label class="bucket-item">
+     <input type="checkbox"/>
+     Make a new memory we'll laugh about years later
+    </label>
+    <label class="bucket-item">
+     <input type="checkbox"/>
+     Celebrate more milestones and wins
+    </label>
+   </div>
+   <div class="bucket-count" id="bucketCount">
+    0 of 6 adventures checked off
+   </div>
+  </section>
+  <section class="center" id="music-visualizer">
+   <div class="eyebrow">
+    Feel the soundtrack
+   </div>
+   <h2>
+    Our little soundwave 🎶
+   </h2>
+   <p class="lead">
+    The bars come alive whenever the birthday song is playing above.
+   </p>
+   <div class="extra-panel">
+    <div aria-label="Music visualizer" class="sound-bars" id="soundBars">
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+     <i>
+     </i>
+    </div>
+    <p class="lead" id="visualizerStatus">
+     Waiting for the soundtrack&hellip;
+    </p>
+   </div>
+  </section>
+  <section class="center" id="mary-secret">
+   <div class="eyebrow">
+    Classified: Mary's secret file
+   </div>
+   <h2>
+    You've found the hidden button 👀
+   </h2>
+   <p class="lead">
+    Only a true explorer gets this far. Press to unlock your secret message.
+   </p>
+   <button class="secret-trigger" id="secretButton" type="button">
+    Unlock Mary's secret ✨
+   </button>
+   <div class="secret-message" id="secretMessage">
+    Pssst, Ignitious&hellip; here's the secret: I'm genuinely glad we crossed paths this year. Thank you for being a good friend, for the laughs, the school memories and for being there through thick and thin. Don't let this new chapter make you forget how much good you already carry. Keep being you, legend. &mdash; Mary ♡
+   </div>
+  </section>
+  <section class="center" id="little-reminder-game">
+   <div class="eyebrow">
+    A little reminder, whenever you need one
+   </div>
+   <h2>
+    A Little Reminder for You
+    <em style="color:var(--primary)">
+     ♡
+    </em>
+   </h2>
+   <p class="lead">
+    A tiny game with a big message. Find all four hearts and collect the reminders waiting inside.
+   </p>
+   <div class="heart-game">
+    <p class="heart-game-intro">
+     No timer, no pressure and no wrong answers. Just tap each heart and keep the little reminders close.
+    </p>
+    <div class="heart-game-progress" id="heartGameProgress">
+     0 of 4 reminders found
+    </div>
+    <div class="heart-collection" id="heartCollection">
+     <button aria-label="Reveal reminder one" class="heart-pick" data-heart="0" type="button">
+      ♡
+      <small>
+       FIND ME
+      </small>
+     </button>
+     <button aria-label="Reveal reminder two" class="heart-pick" data-heart="1" type="button">
+      ♡
+      <small>
+       FIND ME
+      </small>
+     </button>
+     <button aria-label="Reveal reminder three" class="heart-pick" data-heart="2" type="button">
+      ♡
+      <small>
+       FIND ME
+      </small>
+     </button>
+     <button aria-label="Reveal reminder four" class="heart-pick" data-heart="3" type="button">
+      ♡
+      <small>
+       FIND ME
+      </small>
+     </button>
+    </div>
+    <p aria-live="polite" class="heart-game-message" id="heartGameMessage">
+     Your first reminder is hiding in one of these hearts. Tap to find it. ✨
+    </p>
+    <div aria-live="polite" class="heart-game-finale" id="heartGameFinale">
+     <strong>
+      For the days when the world feels heavy&hellip;
+     </strong>
+     You are loved. You are valued. You are appreciated, and you are always worth choosing. You do not have to pretend to be okay every minute or carry every hard thing by yourself. When life feels heavy, remember that you have a shoulder to lean on, a friend who will listen, and someone who is cheering for you. I'm here for the laughs, the serious talks, the wins and the difficult days too. You matter, Ignitious. More than you know. &mdash; Mary ♡
+    </div>
+    <button hidden="" id="heartGameReplay" style="margin-top:18px" type="button">
+     Play this little reminder again &orarr;
+    </button>
+   </div>
+  </section>
+  <section class="center" id="cinematic-ending">
+   <div class="cinematic-end">
+    <div class="eyebrow" style="color:#ffd6e5">
+     And that, my friend&hellip;
+    </div>
+    <h2>
+     &hellip;is only the beginning.
+    </h2>
+    <p>
+     Twenty is not the finish line. It's a fresh page, a new set of possibilities and a whole lot of stories still waiting to happen. Whatever comes next, I hope you meet it with courage, laughter and people who genuinely want to see you win.
+    </p>
+    <div class="end-credit">
+     Happy Chapter 20, Ignitious. &mdash; Mary ♡
+    </div>
+    <button class="gold" id="endingParty" type="button">
+     One last celebration 🎉
+    </button>
+    <div class="ending-replay-actions" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px">
+     <button class="gold" id="replaySurprise" type="button">
+      &orarr; Replay the surprise
+     </button>
+     <button id="readLetterAgain" type="button">
+      💌 Read the letter again
+     </button>
+     <button id="playMusicAgain" type="button">
+      ♫ Play the music again
+     </button>
+    </div>
+    <p style="margin:18px auto 0;font-size:13px;color:#f7eafa">
+     This website ends here. Our story doesn't. ♡
+    </p>
+   </div>
+  </section>
+
+  <section class="games-section" id="chapter20Games">
+   <div class="games-inner">
+    <div class="eyebrow">A little friendly competition ✨</div>
+    <h2>Chapter 20 Game Zone 🎮</h2>
+    <p class="lead">Six little games, six chances to laugh. Let's see how well you know Mary, how lucky you are, and how sharp your memory is!</p>
+    <div class="games-grid">
+     <article class="game-card" id="knowMaryGame">
+      <div class="game-tag">Game 01 · The friendship quiz</div><h3>How Well Do You Know Mary?</h3>
+      <p>Answer these little questions about the friend who made this surprise.</p>
+      <div class="memory-question" id="maryQuizQuestion">Where did our friendship begin?</div>
+      <div class="game-options" id="maryQuizOptions"></div>
+      <div class="game-result" id="maryQuizResult" aria-live="polite">Question 1 of 5</div>
+      <button class="game-btn" id="maryQuizNext" type="button" hidden>Next question</button>
+     </article>
+     <article class="game-card" id="mysteryBoxGame">
+      <div class="game-tag">Game 02 · Pick your surprise</div><h3>Mystery Box Challenge 🎁</h3>
+      <p>Choose one box. Each one hides a birthday surprise or a funny little challenge.</p>
+      <div class="mystery-boxes" id="mysteryBoxes">
+       <button class="mystery-box" type="button" aria-label="Mystery box one">🎁</button><button class="mystery-box" type="button" aria-label="Mystery box two">🎁</button><button class="mystery-box" type="button" aria-label="Mystery box three">🎁</button>
+      </div>
+      <div class="game-result" id="mysteryResult" aria-live="polite">Choose carefully. Your surprise is waiting!</div>
+      <button class="game-btn" id="mysteryReset" type="button">Shuffle boxes</button>
+     </article>
+     <article class="game-card" id="catchStarsGame">
+      <div class="game-tag">Game 03 · Quick fingers</div><h3>Catch the Birthday Stars ⭐</h3>
+      <p>Press start, then catch as many stars as you can before the 15-second timer ends.</p>
+      <div><strong>Score: <span id="starScore">0</span></strong> &nbsp; · &nbsp; <strong>Time: <span id="starTime">15</span>s</strong></div>
+      <div class="star-field" id="starField" aria-label="Birthday star game area"><span style="color:#fff;grid-column:1/-1">Your stars will appear here!</span></div>
+      <button class="game-btn" id="starStart" type="button">Start catching</button>
+      <div class="game-result" id="starResult" aria-live="polite"></div>
+     </article>
+     <article class="game-card" id="spinWheelGame">
+      <div class="game-tag">Game 04 · Birthday luck</div><h3>Spin the Wheel 🎡</h3>
+      <p>Give it a spin and see what your Chapter 20 fortune says.</p>
+      <div class="wheel-wrap"><div class="wheel-disc" id="birthdayWheel" aria-label="Birthday prize wheel">🎡</div><button class="game-btn" id="spinWheelButton" type="button">Spin the wheel</button></div>
+      <div class="game-result" id="wheelResult" aria-live="polite">Ready when you are!</div>
+     </article>
+     <article class="game-card" id="memoryMatchGame">
+      <div class="game-tag">Game 05 · Test your memory</div><h3>Memory Match 🧠</h3>
+      <p>Find all matching pairs. Tap two cards at a time and remember where each symbol is hiding.</p>
+      <div class="game-small">Moves: <strong id="matchMoves">0</strong> · Pairs found: <strong id="matchPairs">0/6</strong></div>
+      <div class="match-grid" id="matchGrid"></div>
+      <button class="game-btn" id="matchRestart" type="button">Restart game</button>
+      <div class="game-result" id="matchResult" aria-live="polite"></div>
+     </article>
+     <article class="game-card" id="guessMemoryGame">
+      <div class="game-tag">Game 06 · Remember when?</div><h3>Guess the Memory 💭</h3>
+      <p>Read the clue and choose the memory it describes.</p>
+      <div class="memory-question" id="guessMemoryQuestion">Which memory is about learning and figuring things out together?</div>
+      <div class="game-options" id="guessMemoryOptions"></div>
+      <div class="game-result" id="guessMemoryResult" aria-live="polite">Let's see what you remember!</div>
+      <button class="game-btn" id="guessMemoryNext" type="button" hidden>Next memory</button>
+     </article>
+    </div>
+   </div>
+  </section>
+
+  <footer>
+   MADE WITH FRIENDSHIP, LAUGHTER &amp; A MILLION LITTLE MEMORIES &middot; FOR IGNITIOUS ♡
+  </footer>
+  <!-- ========================================= -->
+    <!-- JAVASCRIPT: all interactions are kept here -->
+    <!-- ========================================= -->
+    <script>
+   const palettes=[
+{values:['#fff7ef','#2d1b39','#735e79','#9c4d91','#f4a7bd','#fff','#ead8e8'],hero:'linear-gradient(135deg,#fce3eb,#fff4d9,#e9defb)',name:'Blush & lilac',note:'Some people make ordinary days feel like a favourite memory. You are one of those people. ♡'},
+{values:['#eff9f6','#173b3a','#557675','#188b83','#f2a6a0','#fff','#cce8e2'],hero:'linear-gradient(135deg,#d9f2eb,#f4fbf3,#dceefa)',name:'Mint & sky',note:'A little reminder: your presence brings a calm kind of happiness. Keep being wonderfully you. ♡'},
+{values:['#fff8e8','#422b25','#806257','#d36a45','#e8b84e','#fff','#f0ddc3'],hero:'linear-gradient(135deg,#fff0cf,#ffe2d1,#fff8e8)',name:'Peach & sunshine',note:'If kindness had a colour, it would be this sunshine shade. Thank you for being a bright part of my story. ♡'},
+{values:['#f2f0ff','#2c2450','#6d648d','#6654bd','#e5a9ce','#fff','#ddd6f3'],hero:'linear-gradient(135deg,#e9e4ff,#fce8f2,#e6efff)',name:'Dreamy lavender',note:'No matter how colourful life gets, I hope it always leaves room for more memories together. You are appreciated. ♡'}
+];let pi=0;
+function resetTheme(){pi=0;const theme=palettes[0];['bg','ink','muted','primary','secondary','card','line'].forEach((n,i)=>document.documentElement.style.setProperty('--'+n,theme.values[i]));document.documentElement.style.setProperty('--hero-bg',theme.hero);document.body.style.backgroundColor=theme.values[0];const gift=document.querySelector('.surprise-theme');if(gift){gift.textContent='🎁';gift.setAttribute('aria-label','Reveal a surprise colour theme');gift.title='A little colour surprise';}document.getElementById('themeSurpriseNote')?.classList.remove('show');}
+function changeTheme(){
+ pi=(pi+1)%palettes.length;
+ const theme=palettes[pi];
+ ['bg','ink','muted','primary','secondary','card','line'].forEach((n,i)=>document.documentElement.style.setProperty('--'+n,theme.values[i]));
+ document.documentElement.style.setProperty('--hero-bg',theme.hero);
+ document.body.style.backgroundColor=theme.values[0];
+ const gift=document.querySelector('.surprise-theme');
+ gift.textContent=['🎁','🌿','☀️','💜'][pi];
+ gift.setAttribute('aria-label','Current surprise: '+theme.name+'. Click for another colour surprise.');
+ gift.title=theme.name+' — click for another surprise';
+ let note=document.getElementById('themeSurpriseNote');
+ if(!note){note=document.createElement('div');note.id='themeSurpriseNote';note.className='theme-surprise-note';document.body.append(note);}
+ note.innerHTML='<strong>A little note for you · '+theme.name+'</strong><span>'+theme.note+'</span>'; 
+ note.classList.remove('show');void note.offsetWidth;note.classList.add('show');
+}
+function updateFriendshipDays(){const start=new Date(2026,4,18,0,0,0);
+// Change 18 to the exact day you first met, if you remember it.
+const now=new Date();const elapsed=Math.max(0,now-start);const days=Math.floor(elapsed/86400000);const hours=Math.floor((elapsed%86400000)/3600000);const minutes=Math.floor((elapsed%3600000)/60000);const seconds=Math.floor((elapsed%60000)/1000);['friendshipDaysHeading','friendshipDaysStrong','friendshipDaysCopy'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=days;});[['friendshipHours',hours],['friendshipMinutes',minutes],['friendshipSeconds',seconds]].forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value).padStart(2,'0');});}
+updateFriendshipDays();setInterval(updateFriendshipDays,1000);
+document.querySelectorAll('.photo-card').forEach(card=>{
+ const img=card.querySelector('.photo-preview'),placeholder=card.querySelector('.photo-placeholder'),frame=card.querySelector('.photo-frame');
+ const reveal=document.createElement('button');reveal.type='button';reveal.className='photo-reveal';reveal.innerHTML='<span class="reveal-stamp">✧</span><strong>A little memory<br>just for you</strong><small>Tap to reveal</small>';
+ frame.append(reveal);
+ function photoReady(){frame.classList.add('has-photo');placeholder.style.display='none';}
+ img.addEventListener('load',photoReady);
+ img.addEventListener('error',()=>{frame.classList.remove('has-photo','is-revealed');placeholder.style.display='grid';});
+ if(img.complete&&img.naturalWidth>0)photoReady();
+ reveal.addEventListener('click',()=>{if(frame.classList.contains('has-photo'))frame.classList.add('is-revealed');});
+ frame.addEventListener('click',e=>{if(e.target===img&&frame.classList.contains('has-photo'))frame.classList.add('is-revealed');});
+});
+const birthdayPlayer=document.getElementById('player');
+if(birthdayPlayer){birthdayPlayer.addEventListener('error',()=>{const note=document.getElementById('musicNote');if(note)note.textContent='Song not found. Check the song filename in the audio src and refresh the page.';});birthdayPlayer.addEventListener('canplay',()=>{const note=document.getElementById('musicNote');if(note)note.textContent='Your soundtrack is ready. Open the surprise to start it, or press play here.';});}
+function answer(n){document.getElementById('answerText').textContent=n===1?'Correct answer! You understood the assignment 😂💗':'That is the ONLY acceptable answer. Best-friend privileges confirmed! 😌💞';party()}
+function party(){let c=['#f4a7bd','#ffc96b','#9c4d91','#83cfc1','#b9a5ef'];for(let i=0;i<85;i++){let d=document.createElement('i');d.className='confetti';d.style.left=Math.random()*100+'vw';d.style.background=c[Math.floor(Math.random()*c.length)];d.style.animationDelay=Math.random()+'s';document.body.append(d);setTimeout(()=>d.remove(),4000)}}
+function revealBirthdayWishes(){const lines=[...document.querySelectorAll('#wishLines .wish-line')];const button=document.getElementById('revealWishes');lines.forEach((line,index)=>setTimeout(()=>line.classList.add('visible'),index*115));button.textContent='All 20 wishes, just for you ♡';button.disabled=true;setTimeout(()=>document.getElementById('wishLines').scrollIntoView({behavior:'smooth',block:'center'}),250);}
+function blowCandlesOut(){const stage=document.getElementById('cakeStage');const message=document.getElementById('candleMessage');const button=document.getElementById('blowCandles');if(stage.classList.contains('blown'))return;stage.classList.add('blown');message.classList.add('show');button.textContent='Wish sent into the universe ✨';button.disabled=true;party();}
+function birthdayFinale(){const card=document.getElementById('finalBirthdayCard');card.style.display='block';party();card.scrollIntoView({behavior:'smooth',block:'center'});}
+function saveWish(){document.getElementById('wishStatus').textContent='Your wish is written right here. ✨';}
+function clearWish(){document.getElementById('wish').value='';document.getElementById('wishStatus').textContent='A fresh page for a new wish.';}
+let scratchReady=false;function resetScratch(){const c=document.getElementById('scratch');if(!c)return;const ctx=c.getContext('2d'),r=c.getBoundingClientRect(),d=window.devicePixelRatio||1;c.width=Math.max(1,r.width*d);c.height=Math.max(1,r.height*d);ctx.setTransform(d,0,0,d,0,0);ctx.globalCompositeOperation='source-over';const grad=ctx.createLinearGradient(0,0,r.width,r.height);grad.addColorStop(0,'#d99daf');grad.addColorStop(.5,'#edc3ce');grad.addColorStop(1,'#c889a1');ctx.fillStyle=grad;ctx.fillRect(0,0,r.width,r.height);ctx.fillStyle='#63394d';ctx.textAlign='center';ctx.font='700 19px DM Sans';ctx.fillText('✧ SCRATCH TO REVEAL ✧',r.width/2,r.height/2-5);ctx.font='12px DM Sans';ctx.fillText('a little message just for you',r.width/2,r.height/2+23);scratchReady=true;} (function(){const c=document.getElementById('scratch');if(!c)return;const ctx=c.getContext('2d');let drawing=false;function erase(e){if(!scratchReady)return;const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(x,y,25,0,Math.PI*2);ctx.fill();}c.addEventListener('pointerdown',e=>{drawing=true;c.setPointerCapture(e.pointerId);erase(e)});c.addEventListener('pointermove',e=>{if(drawing)erase(e)});['pointerup','pointercancel','pointerleave'].forEach(ev=>c.addEventListener(ev,()=>drawing=false));resetScratch();window.addEventListener('resize',resetScratch);})();
+(function(){const heart=document.getElementById('heartHold');if(!heart)return;const label=document.getElementById('heartHoldLabel'),hint=document.getElementById('letterHint'),letter=document.getElementById('friendLetter');let timer=null,done=false;function stop(){if(done)return;clearTimeout(timer);heart.classList.remove('holding');label.textContent='Press & hold';hint.textContent='Almost! Hold the heart until the letter appears. ♡';}function start(e){if(done)return;e.preventDefault();clearTimeout(timer);heart.classList.add('holding');label.textContent='Keep holding…';hint.textContent='A little patience… your letter is on its way. 💕';timer=setTimeout(()=>{done=true;heart.classList.remove('holding');heart.classList.add('revealed');label.textContent='Letter Revealed';hint.textContent='A little something from Mary, with friendship. ♡';letter.classList.add('show');letter.setAttribute('aria-hidden','false');heart.disabled=true;party();setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'center'}),350);},1800);}heart.addEventListener('pointerdown',start);['pointerup','pointerleave','pointercancel'].forEach(ev=>heart.addEventListener(ev,stop));heart.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!done){start(e);}});heart.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')stop();});window.addEventListener('birthday:replay',()=>{clearTimeout(timer);done=false;heart.disabled=false;heart.classList.remove('holding','revealed');label.textContent='Press & hold';hint.textContent='Keep holding for a little surprise. ♡';letter.classList.remove('show');letter.setAttribute('aria-hidden','true');});})();
+function revealFutureLetter(){const content=document.getElementById('futureLetterContent'),button=document.getElementById('futureLetterButton');content.classList.add('show');button.textContent='A message from the past, just for you ♡';button.disabled=true;party();content.scrollIntoView({behavior:'smooth',block:'center'});}
+
+// Playful YES / NO opening interaction.
+(function(){
+ const gate=document.getElementById('openingGate');
+ const yes=document.getElementById('gateYes');
+ const no=document.getElementById('gateNo');
+ const enter=document.getElementById('gateEnter');
+ const message=document.getElementById('gateMessage');
+ const buttons=document.getElementById('gateButtons');
+ const foot=document.getElementById('gateFoot');
+ let accepted=false;
+ window.addEventListener('birthday:replay',()=>{accepted=false;});
+ function dodge(){
+  if(accepted)return;
+  const area=buttons.getBoundingClientRect();
+  const btn=no.getBoundingClientRect();
+  const maxX=Math.max(0,area.width-btn.width);
+  const maxY=30;
+  const x=Math.random()*maxX;
+  const y=(Math.random()-.5)*maxY;
+  no.style.position='relative';
+  no.style.left=(x-(area.width-btn.width)/2)+'px';
+  no.style.top=y+'px';
+  no.style.transform='rotate('+(Math.random()*18-9)+'deg)';
+  foot.textContent=['Nope, not escaping that easily 😂','The button has its own plans! 🙈','Wrong answer, bestie. Try YES!','It is running away from you! 🏃'][Math.floor(Math.random()*4)];
+ }
+ no.addEventListener('pointerenter',dodge);
+ no.addEventListener('pointerdown',function(e){e.preventDefault();dodge();});
+ no.addEventListener('click',function(e){e.preventDefault();dodge();});
+ yes.addEventListener('click',function(){
+  accepted=true;no.style.display='none';yes.style.display='none';
+  message.classList.add('show');enter.classList.add('show');
+  foot.textContent='Made with friendship, memories and a little mischief — Mary ♡';
+  party();
+ });
+ enter.addEventListener('click',function(){document.body.classList.remove('site-locked');gate.classList.add('dismissed');if(birthdayPlayer&&birthdayPlayer.src){birthdayPlayer.play().catch(()=>{});}});
+})();
+
+
+// Small, balanced finishing details: a rotating birthday boost and reading progress.
+(function(){
+ const boosts=[
+  'Chapter 20 looks good on you, Ignitious. Keep being curious, kind and unapologetically yourself. ♡',
+  'May your ideas become real things, your effort open doors, and your days hold plenty of reasons to laugh.',
+  'You have made this year brighter for the people around you. I hope 20 brings that brightness back to you.',
+  'A reminder for your new chapter: you do not have to have everything figured out to make beautiful progress.',
+  'More confidence for the big dreams, more laughter for ordinary days, and more wins worth celebrating. 🎉',
+  'Never underestimate how much good you bring into a room just by being yourself. Happy Chapter 20!'
+ ];
+ const text=document.getElementById('birthdayBoostText'),button=document.getElementById('birthdayBoostButton');
+ if(text&&button){let previous=0;button.addEventListener('click',()=>{let next;do{next=Math.floor(Math.random()*boosts.length)}while(next===previous);previous=next;text.animate([{opacity:0,transform:'translateY(7px)'},{opacity:1,transform:'translateY(0)'}],{duration:360,easing:'ease-out'});text.textContent=boosts[next];party();});}
+ const bar=document.getElementById('readingProgress');
+ const topButton=document.createElement('button');topButton.id='backToTop';topButton.type='button';topButton.setAttribute('aria-label','Back to top');topButton.title='Back to top';topButton.textContent='↑';document.body.append(topButton);
+ function updateScroll(){const max=document.documentElement.scrollHeight-window.innerHeight;const progress=max>0?(window.scrollY/max)*100:0;if(bar)bar.style.width=progress+'%';topButton.classList.toggle('visible',window.scrollY>500);}
+ window.addEventListener('scroll',updateScroll,{passive:true});window.addEventListener('resize',updateScroll);updateScroll();
+ topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+})();
+
+// Friendship quiz: simple, self-contained and keyboard accessible.
+(function(){
+ const questions=[
+  {q:'What brought us together in the first place?',a:['A school moment','A random online game','A music concert','A shopping trip'],correct:0,good:'Exactly! A school moment became the start of our story. 📚',bad:'Not quite 😂 It all began through school.'},
+  {q:'Which activity is part of our memories?',a:['Reading and studying together','Training for a marathon','Building a spaceship','Cooking on TV'],correct:0,good:'Yes! Our reading and study moments deserve their own chapter. 📖',bad:'Close, but think of our study and reading days!'},
+  {q:'What is the main message of this birthday website?',a:['You owe Mary snacks','Our friendship is appreciated','You must do all the homework','This is a secret exam'],correct:1,good:'You got it! Your friendship is genuinely appreciated. 🤝',bad:'The answer is our friendship — and how much it is appreciated. ♡'}
+ ];
+ let index=0,score=0,answered=false;
+ const q=document.getElementById('quizQuestion'),opts=document.getElementById('quizOptions'),progress=document.getElementById('quizProgress'),feedback=document.getElementById('quizFeedback'),next=document.getElementById('quizNext');
+ if(!q||!opts||!progress||!feedback||!next)return;
+ function render(){const item=questions[index];answered=false;progress.textContent='Question '+(index+1)+' of '+questions.length;q.textContent=item.q;feedback.textContent='Choose your answer, birthday boy.';next.hidden=true;next.textContent=index===questions.length-1?'See my result ✨':'Next question →';opts.innerHTML='';item.a.forEach((label,i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{if(answered)return;answered=true;const correct=i===item.correct;if(correct)score++;feedback.textContent=correct?item.good:item.bad;[...opts.children].forEach((button,j)=>{button.disabled=true;if(j===item.correct)button.style.borderColor='var(--primary)';});next.hidden=false;});opts.append(b);});}
+ next.addEventListener('click',()=>{if(!answered)return;if(index<questions.length-1){index++;render();}else{progress.textContent='Challenge complete · '+score+'/3';q.textContent=score===3?'Perfect score! You know our story. 🏆':'Thanks for playing, birthday boy!';opts.innerHTML='';feedback.textContent=score===3?'Mary approves. Friendship memory champion status unlocked! 😂':"The important thing is the memories we are still making. Go explore the hidden notes! ♡";next.hidden=true;party();}});
+ window.addEventListener('birthday:replay',()=>{index=0;score=0;answered=false;render();});
+ render();
+})();
+// Expandable Open When cards.
+document.querySelectorAll('.when-card > button').forEach(button=>button.addEventListener('click',()=>{const card=button.closest('.when-card');const open=card.classList.toggle('open');button.setAttribute('aria-expanded',String(open));button.querySelector('span').textContent=open?'−':'＋';}));
+// Sticky notes flip open on tap; tap again to close.
+document.querySelectorAll('.memory-note').forEach(note=>note.addEventListener('click',()=>{const open=note.classList.toggle('open');note.querySelector('small').textContent=open?'Tap to close ✦':'Tap to reveal ✦';}));
+
+
+
+// The four-heart reminder game: gentle, untimed and replayable.
+(function(){
+ const messages=[
+  'You are loved, even on the ordinary days when nobody says it out loud. ♡',
+  'You are valued for who you are, not just for what you achieve. ✨',
+  'You are appreciated. Your presence, your kindness and your friendship matter. 🌟',
+  'You are worth choosing — in friendship, in the good days and in the difficult ones. 💛'
+ ];
+ const buttons=[...document.querySelectorAll('[data-heart]')];
+ const progress=document.getElementById('heartGameProgress');
+ const message=document.getElementById('heartGameMessage');
+ const finale=document.getElementById('heartGameFinale');
+ const replay=document.getElementById('heartGameReplay');
+ if(!buttons.length||!progress||!message||!finale||!replay)return;
+ let found=0;
+ buttons.forEach((button)=>button.addEventListener('click',()=>{
+  if(button.disabled)return;
+  const index=Number(button.dataset.heart);
+  button.disabled=true;button.innerHTML='💗<small>FOUND</small>';
+  found++;progress.textContent=found+' of 4 reminders found';
+  message.textContent=messages[index];
+  if(found===4){finale.classList.add('show');message.textContent='You found every reminder. Keep them with you, birthday boy. ♡';replay.hidden=false;party();}
+ }));
+ replay.addEventListener('click',()=>{found=0;buttons.forEach(button=>{button.disabled=false;button.innerHTML='♡<small>FIND ME</small>';});progress.textContent='0 of 4 reminders found';message.textContent='Your first reminder is hiding in one of these hearts. Tap to find it. ✨';finale.classList.remove('show');replay.hidden=true;});
+})();
+
+// Extra birthday interactions: gifts, bucket list, secret note and soundtrack visualizer.
+(function(){
+ const gifts=[
+  '🎟️ Your first gift: a lifetime pass to laugh at my jokes — even the terrible ones. 😂',
+  '📚 Your second gift: unlimited study-buddy memories, random conversations and school-day stories.',
+  '🌟 Your third gift: a reminder that I am always cheering for your growth, your goals and your wins. Keep shining, Ignitious!'
+ ];
+ document.querySelectorAll('[data-gift]').forEach(btn=>btn.addEventListener('click',()=>{if(btn.classList.contains('opened'))return;btn.classList.add('opened');btn.innerHTML='✨<span>Opened!</span><small>Surprise unlocked</small>';const msg=document.getElementById('giftMessage');msg.textContent=gifts[Number(btn.dataset.gift)];party();}));
+ const checks=[...document.querySelectorAll('.bucket-item input')],count=document.getElementById('bucketCount');
+ function updateBucket(){const n=checks.filter(x=>x.checked).length;count.textContent=n+' of '+checks.length+' adventures checked off'+(n===checks.length?' — our next chapter is going to be legendary! 🎉':'');}
+ checks.forEach(x=>x.addEventListener('change',updateBucket));
+ const secretButton=document.getElementById('secretButton'),secret=document.getElementById('secretMessage');
+ secretButton?.addEventListener('click',()=>{secret.classList.toggle('show');secretButton.textContent=secret.classList.contains('show')?'Secret unlocked ♡':"Unlock Mary's secret ✨";if(secret.classList.contains('show'))party();});
+ const player=document.getElementById('player'),bars=document.getElementById('soundBars'),status=document.getElementById('visualizerStatus');
+ if(player&&bars){const play=()=>{bars.classList.add('playing');status.textContent='The soundtrack is playing — let the memories roll. ♡';};const pause=()=>{bars.classList.remove('playing');status.textContent=player.ended?'The song has ended. Keep the good memories playing.':'Paused for now…';};player.addEventListener('play',play);player.addEventListener('playing',play);player.addEventListener('pause',pause);player.addEventListener('ended',pause);}
+ document.getElementById('endingParty')?.addEventListener('click',()=>{party();const b=document.getElementById('endingParty');b.textContent='Chapter 20 celebrated! ♡';b.disabled=true;});
+ document.getElementById('replaySurprise')?.addEventListener('click',()=>{
+  const gate=document.getElementById('openingGate');
+  const yes=document.getElementById('gateYes');
+  const no=document.getElementById('gateNo');
+  const message=document.getElementById('gateMessage');
+  const enter=document.getElementById('gateEnter');
+  const foot=document.getElementById('gateFoot');
+  const buttons=document.getElementById('gateButtons');
+  const player=document.getElementById('player');
+  if(player){player.pause();try{player.currentTime=0;}catch(e){}}
+  if(gate){gate.classList.remove('dismissed');document.body.classList.add('site-locked');}
+  if(yes)yes.style.display='';
+  if(no){no.style.display='';no.style.position='';no.style.left='';no.style.top='';no.style.transform='';}
+  if(message)message.classList.remove('show');
+  if(enter)enter.classList.remove('show');
+  if(foot)foot.textContent='P.S. That “No” button looks a little suspicious…';
+  if(buttons)buttons.style.display='';
+
+  // Reset the big moments so replay really starts fresh.
+  window.dispatchEvent(new Event('birthday:replay'));
+  if(typeof resetTheme==='function')resetTheme();
+  document.getElementById('heartGameReplay')?.click();
+  document.querySelectorAll('.photo-frame').forEach(frame=>frame.classList.remove('is-revealed'));
+  document.querySelectorAll('.when-card').forEach(card=>{card.classList.remove('open');const b=card.querySelector('button');if(b){b.setAttribute('aria-expanded','false');const symbol=b.querySelector('span');if(symbol)symbol.textContent='＋';}});
+  document.querySelectorAll('.memory-note').forEach(note=>{note.classList.remove('open');const small=note.querySelector('small');if(small)small.textContent='Tap to reveal ✦';});
+  document.querySelectorAll('.bucket-item input').forEach(input=>{input.checked=false;input.dispatchEvent(new Event('change'));});
+  document.querySelectorAll('#wishLines .wish-line').forEach(line=>line.classList.remove('visible'));
+  const wishesButton=document.getElementById('revealWishes');if(wishesButton){wishesButton.disabled=false;wishesButton.textContent='Unwrap your 20 wishes 🎁';}
+  const cake=document.getElementById('cakeStage');if(cake)cake.classList.remove('blown');
+  const candleMessage=document.getElementById('candleMessage');if(candleMessage)candleMessage.classList.remove('show');
+  const candleButton=document.getElementById('blowCandles');if(candleButton){candleButton.disabled=false;candleButton.textContent="I've made my wish — blow! ✨";}
+  const finalCard=document.getElementById('finalBirthdayCard');if(finalCard)finalCard.style.display='none';
+  const future=document.getElementById('futureLetterContent');if(future)future.classList.remove('show');
+  const futureButton=document.getElementById('futureLetterButton');if(futureButton){futureButton.disabled=false;futureButton.textContent='Open your message from 2026 ✨';}
+  const secret=document.getElementById('secretMessage');if(secret)secret.classList.remove('show');
+  const secretButton=document.getElementById('secretButton');if(secretButton)secretButton.textContent="Unlock Mary's secret ✨";
+  document.querySelectorAll('[data-gift]').forEach((btn,i)=>{btn.classList.remove('opened');btn.innerHTML='🎁<span>Gift number '+(i+1)+'</span><small>Tap to open</small>';});
+  const giftMessage=document.getElementById('giftMessage');if(giftMessage)giftMessage.textContent='Your surprises are waiting…';
+  const endingParty=document.getElementById('endingParty');if(endingParty){endingParty.disabled=false;endingParty.textContent='One last celebration 🎉';}
+  document.getElementById('soundBars')?.classList.remove('playing');
+  if(typeof resetScratch==='function')resetScratch();
+  window.scrollTo({top:0,behavior:'auto'});
+ });
+ document.getElementById('readLetterAgain')?.addEventListener('click',()=>{const letter=document.getElementById('friendLetter'),heart=document.getElementById('heartHold');letter?.classList.add('show');letter?.setAttribute('aria-hidden','false');if(heart){heart.classList.add('revealed');heart.disabled=false;const label=document.getElementById('heartHoldLabel');if(label)label.textContent='Letter Revealed';}document.getElementById('last-surprise')?.scrollIntoView({behavior:'smooth',block:'start'});});
+ document.getElementById('playMusicAgain')?.addEventListener('click',()=>{const player=document.getElementById('player');if(!player)return;player.currentTime=0;player.play().then(()=>{document.getElementById('birthdaySoundtrack')?.scrollIntoView({behavior:'smooth',block:'center'});}).catch(()=>{document.getElementById('birthdaySoundtrack')?.scrollIntoView({behavior:'smooth',block:'center'});player.focus();});});
+})();
+
+
+// Mary's photo path slot: show the photo when its path is valid; otherwise keep the placeholder.
+(()=>{
+ const img=document.querySelector('.mary-photo');
+ if(!img)return;
+ const placeholder=img.parentElement.querySelector('.ign-slide-placeholder');
+ img.addEventListener('load',()=>{img.style.display='block';if(placeholder)placeholder.style.display='none';});
+ img.addEventListener('error',()=>{img.style.display='none';if(placeholder)placeholder.style.display='grid';});
+ if(img.complete&&img.naturalWidth>0){img.style.display='block';if(placeholder)placeholder.style.display='none';}
+})();
+
+// Ignitious photo slideshow: missing images show a helpful placeholder.
+(()=>{
+ const files = [
+    'thuo/ignitiouscasual.jpeg',
+    'thuo/ignitiouschapter20.jpeg',
+    'thuo/ignitiousfavourite.jpeg',
+    'thuo/ignitiousportrait.jpg',
+    'thuo/ignitioussmile.jpeg'
+];
+ const captions=['Chapter 20 looks good on you. ♡','A face worth celebrating.','Another memory for the collection.','Keep being wonderfully you.','More good moments ahead.'];
+ let index=0,timer=null,playing=true;
+ const img=document.getElementById('ignSlideImage'),placeholder=document.getElementById('ignSlidePlaceholder'),caption=document.getElementById('ignSlideCaption'),count=document.getElementById('ignSlideCount'),toggle=document.getElementById('ignPlayPause');
+ if(!img)return;
+ function show(){const src=files[index];img.style.display='block';placeholder.style.display='none';img.onerror=()=>{img.style.display='none';placeholder.style.display='grid';placeholder.querySelector('strong').textContent='Add your own photos in the thuo folder';};img.src=src;caption.textContent=captions[index];count.textContent=(index+1)+' / '+files.length;}
+ function next(){index=(index+1)%files.length;show();} function prev(){index=(index-1+files.length)%files.length;show();}
+ function start(){stop();timer=setInterval(next,4500);playing=true;toggle.textContent='Ⅱ Pause';toggle.setAttribute('aria-label','Pause slideshow');}
+ function stop(){if(timer)clearInterval(timer);timer=null;playing=false;toggle.textContent='▶ Play';toggle.setAttribute('aria-label','Play slideshow');}
+ document.getElementById('ignNext')?.addEventListener('click',()=>{next();if(playing)start();});
+ document.getElementById('ignPrev')?.addEventListener('click',()=>{prev();if(playing)start();});
+ toggle?.addEventListener('click',()=>playing?stop():start());
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+ show();start();
+})();
+
+
+   // ===== CHAPTER 20 GAMES: independent of the original site interactions =====
+   (()=>{
+    const byId=id=>document.getElementById(id);
+    // How well do you know Mary?
+    const maryQuestions=[
+     {q:'Where did our friendship begin?',a:['At school','At the beach','At a concert'],c:0,why:'School brought us together!'},
+     {q:'What have we spent time doing together?',a:['Studying and reading','Deep-sea diving','Mountain climbing'],c:0,why:'From books to study sessions — we have done that together.'},
+     {q:'What makes our friendship special?',a:['Only the good days','Showing up through thick and thin','Never talking'],c:1,why:'The best friendships show up in every season.'},
+     {q:'What do we enjoy sharing?',a:['Ideas and little adventures','Tax returns','Weather reports only'],c:0,why:'The random ideas and adventures are part of our story.'},
+     {q:'What does Mary wish for your Chapter 20?',a:['More stress','A year full of growth, joy and wins','No more birthdays'],c:1,why:'A beautiful new chapter with many wins!'}
+    ];
+    let mq=0,mScore=0,mAnswered=false;
+    function renderMary(){const q=maryQuestions[mq];byId('maryQuizQuestion').textContent=q.q;byId('maryQuizOptions').innerHTML='';q.a.forEach((a,i)=>{const b=document.createElement('button');b.className='game-option';b.textContent=a;b.type='button';b.onclick=()=>{if(mAnswered)return;mAnswered=true;const ok=i===q.c;if(ok)mScore++;byId('maryQuizResult').textContent=(ok?'Correct! ✨ ':'Not quite! ') + q.why+' Score: '+mScore+'/'+(mq+1);[...byId('maryQuizOptions').children].forEach((el,j)=>{el.disabled=true;if(j===q.c)el.style.background='#dff3e8';});byId('maryQuizNext').hidden=false;};byId('maryQuizOptions').appendChild(b);});byId('maryQuizResult').textContent='Question '+(mq+1)+' of '+maryQuestions.length+' · Score: '+mScore;byId('maryQuizNext').hidden=true;mAnswered=false;}
+    byId('maryQuizNext').addEventListener('click',()=>{mq++;if(mq>=maryQuestions.length){byId('maryQuizQuestion').textContent='You scored '+mScore+' out of '+maryQuestions.length+'!';byId('maryQuizOptions').innerHTML='';byId('maryQuizResult').textContent=mScore===5?'Mary is impressed. You know your friend! 🏆':'Good try! Every memory is another reason to celebrate.';byId('maryQuizNext').textContent='Play again';byId('maryQuizNext').hidden=false;byId('maryQuizNext').onclick=()=>{mq=0;mScore=0;byId('maryQuizNext').onclick=null;byId('maryQuizNext').textContent='Next question';renderMary();};}else renderMary();});renderMary();
+    // Mystery boxes
+    const surprises=['🎉 Surprise! You have officially unlocked birthday VIP status.','😂 Challenge: say “Chapter 20 is my year!” with confidence.','💌 Gift unlocked: one lifetime supply of good wishes from Mary.'];
+    function shuffleBoxes(){const order=[...surprises].sort(()=>Math.random()-.5);document.querySelectorAll('.mystery-box').forEach((b,i)=>{b.disabled=false;b.textContent='🎁';b.onclick=()=>{b.textContent='✨';b.disabled=true;byId('mysteryResult').textContent=order[i];document.querySelectorAll('.mystery-box').forEach(x=>x.disabled=true);};});byId('mysteryResult').textContent='Choose carefully. Your surprise is waiting!';}
+    byId('mysteryReset').addEventListener('click',shuffleBoxes);shuffleBoxes();
+    // Catch stars
+    let starTick=null,starScore=0,starRemaining=15;
+    function startStars(){clearInterval(starTick);starScore=0;starRemaining=15;byId('starScore').textContent='0';byId('starTime').textContent='15';byId('starResult').textContent='Catch them!';const field=byId('starField');field.innerHTML='';for(let i=0;i<18;i++){const b=document.createElement('button');b.className='star-target';b.type='button';b.textContent=['⭐','🌟','✨'][Math.floor(Math.random()*3)];b.setAttribute('aria-label','Catch a star');b.onclick=()=>{if(starRemaining<=0)return;starScore++;byId('starScore').textContent=starScore;b.style.visibility='hidden';};field.appendChild(b);}starTick=setInterval(()=>{starRemaining--;byId('starTime').textContent=starRemaining;if(starRemaining<=0){clearInterval(starTick);field.querySelectorAll('button').forEach(b=>b.disabled=true);byId('starResult').textContent='Time! You caught '+starScore+' stars. '+(starScore>=12?'Star catcher champion! 🏆':'Nice try — give it another go!');}},1000);}
+    byId('starStart').addEventListener('click',startStars);
+    // Spin wheel
+    const fortunes=['A year of big wins 🏆','Unlimited good vibes ✨','A surprise adventure 🧭','More laughter with friends 😂','Dreams getting closer 🌠','A legendary birthday 🎂'];let spinning=false;
+    byId('spinWheelButton').addEventListener('click',()=>{if(spinning)return;spinning=true;const idx=Math.floor(Math.random()*fortunes.length);const wheel=byId('birthdayWheel');wheel.style.transform='rotate('+(1440+idx*60+Math.random()*35)+'deg)';byId('wheelResult').textContent='The wheel is choosing your fortune…';setTimeout(()=>{byId('wheelResult').textContent=fortunes[idx];spinning=false;},2700);});
+    // Memory match
+    const symbols=['🎂','🎈','🎁','⭐','💌','🎉'];let first=null,lock=false,moves=0,pairs=0;
+    function setupMatch(){const deck=[...symbols,...symbols].sort(()=>Math.random()-.5);first=null;lock=false;moves=0;pairs=0;byId('matchMoves').textContent='0';byId('matchPairs').textContent='0/6';byId('matchResult').textContent='Find all six pairs!';const grid=byId('matchGrid');grid.innerHTML='';deck.forEach((sym,i)=>{const b=document.createElement('button');b.className='match-card';b.type='button';b.textContent='?';b.dataset.symbol=sym;b.dataset.index=i;b.setAttribute('aria-label','Hidden memory card');b.onclick=()=>{if(lock||b.classList.contains('matched')||b===first)return;b.textContent=sym;b.classList.add('flipped');if(!first){first=b;return;}moves++;byId('matchMoves').textContent=moves;if(first.dataset.symbol===b.dataset.symbol){first.classList.remove('flipped');b.classList.remove('flipped');first.classList.add('matched');b.classList.add('matched');first.disabled=true;b.disabled=true;first=null;pairs++;byId('matchPairs').textContent=pairs+'/6';if(pairs===6)byId('matchResult').textContent='All pairs found in '+moves+' moves. Memory master! 🧠';}else{lock=true;const prev=first;first=null;setTimeout(()=>{prev.textContent='?';b.textContent='?';prev.classList.remove('flipped');b.classList.remove('flipped');lock=false;},750);}};grid.appendChild(b);});}
+    byId('matchRestart').addEventListener('click',setupMatch);setupMatch();
+    // Guess the memory
+    const memories=[
+     {q:'Which memory is about learning and figuring things out together?',a:['Study sessions','A shopping race','A football final'],c:0,why:'Our study and reading moments!'},
+     {q:'Which memory sounds like the everyday moments that became special?',a:['Random hangouts','A business meeting','A train journey'],c:0,why:'The little hangouts became favourite memories.'},
+     {q:'Which one describes the kind of friendship we celebrate?',a:['Only showing up when it is easy','Supporting each other through thick and thin','Keeping score'],c:1,why:'Being there for each other is what matters.'},
+     {q:'What is waiting beyond Chapter 20?',a:['More shared adventures','The end of the story','No more laughter'],c:0,why:'There are still so many memories to make!'}
+    ];let gi=0,gAnswered=false;
+    function renderGuess(){const q=memories[gi];byId('guessMemoryQuestion').textContent=q.q;byId('guessMemoryOptions').innerHTML='';q.a.forEach((a,i)=>{const b=document.createElement('button');b.className='game-option';b.type='button';b.textContent=a;b.onclick=()=>{if(gAnswered)return;gAnswered=true;byId('guessMemoryResult').textContent=(i===q.c?'You got it! ✨ ':'Almost! ')+q.why;[...byId('guessMemoryOptions').children].forEach((el,j)=>{el.disabled=true;if(j===q.c)el.style.background='#dff3e8';});byId('guessMemoryNext').hidden=false;};byId('guessMemoryOptions').appendChild(b);});byId('guessMemoryResult').textContent='Memory '+(gi+1)+' of '+memories.length;byId('guessMemoryNext').hidden=true;gAnswered=false;}
+    byId('guessMemoryNext').addEventListener('click',()=>{gi++;if(gi>=memories.length){gi=0;byId('guessMemoryResult').textContent='You made it through all the memories! ♡';}renderGuess();});renderGuess();
+   })();
+
+  </script>
+
+<script>
+// Drag-enabled arrow-and-heart intro.
+(function(){
+ const screen=document.getElementById('arrowIntro');
+ const inner=document.getElementById('introInner');
+ const arrow=document.getElementById('introArrow');
+ const heart=document.getElementById('introHeart');
+ const next=document.getElementById('introContinue');
+ const hint=document.getElementById('introSmall');
+ if(!screen||!inner||!arrow||!heart||!next)return;
+
+ let pointerId=null,startX=0,startY=0,dx=0,dy=0,finished=false;
+ const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+
+ function launch(){
+  if(finished)return;
+  finished=true;
+  inner.classList.add('launched');
+  screen.classList.add('opened');
+  heart.classList.add('opened');
+  hint.textContent='The surprise is unfolding… ♡';
+  window.setTimeout(()=>{
+   screen.classList.add('slide-open');
+   screen.querySelector('#introReveal')?.setAttribute('aria-hidden','false');
+  },620);
+  window.setTimeout(()=>next.focus({preventScroll:true}),2450);
+ }
+
+ arrow.addEventListener('pointerdown',e=>{
+  if(finished||pointerId!==null)return;
+  e.preventDefault();
+  pointerId=e.pointerId;startX=e.clientX;startY=e.clientY;dx=0;dy=0;
+  arrow.style.transition='none';arrow.style.cursor='grabbing';
+  try{arrow.setPointerCapture(pointerId);}catch(_){}
+ });
+ arrow.addEventListener('pointermove',e=>{
+  if(pointerId===null||e.pointerId!==pointerId||finished)return;
+  e.preventDefault();
+  dx=clamp(e.clientX-startX,-90,260);
+  dy=clamp(e.clientY-startY,-230,100);
+  arrow.style.setProperty('--drag-x',dx+'px');
+  arrow.style.setProperty('--drag-y',dy+'px');
+ });
+ function release(e){
+  if(pointerId===null||e.pointerId!==pointerId)return;
+  const distance=Math.hypot(dx,dy);
+  pointerId=null;arrow.style.cursor='grab';
+  if(distance>24){
+   arrow.style.transition='transform .62s cubic-bezier(.2,.8,.2,1),opacity .4s .25s';
+   launch();
+  }else{
+   arrow.style.transition='transform .25s ease';
+   arrow.style.setProperty('--drag-x','0px');
+   arrow.style.setProperty('--drag-y','0px');
+  }
+ }
+ arrow.addEventListener('pointerup',release);
+ arrow.addEventListener('pointercancel',release);
+ window.addEventListener('pointerup',release);
+ window.addEventListener('pointercancel',release);
+ arrow.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&!finished){e.preventDefault();launch();}
+ });
+ arrow.addEventListener('click',()=>{
+  if(!finished)launch();
+ });
+ next.addEventListener('click',()=>{
+  screen.classList.add('intro-gone');
+  const gate=document.getElementById('openingGate');
+  if(gate)gate.classList.remove('dismissed');
+  window.setTimeout(()=>{screen.style.display='none';},850);
+ });
+})();
+</script>
+
+ </body>
+</html>
